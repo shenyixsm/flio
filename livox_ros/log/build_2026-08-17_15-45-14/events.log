@@ -1,0 +1,483 @@
+[0.000000] (-) TimerEvent: {}
+[0.000384] (-) JobUnselected: {'identifier': 'livox_sdk2'}
+[0.000654] (livox_ros_driver2) JobQueued: {'identifier': 'livox_ros_driver2', 'dependencies': OrderedDict()}
+[0.000742] (livox_ros_driver2) JobStarted: {'identifier': 'livox_ros_driver2'}
+[0.005922] (livox_ros_driver2) JobProgress: {'identifier': 'livox_ros_driver2', 'progress': 'cmake'}
+[0.006595] (livox_ros_driver2) Command: {'cmd': ['/usr/bin/cmake', '/home/shenyi/flio_mapping/livox_ros/src/livox_ros_driver2', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2'], 'cwd': '/home/shenyi/flio_mapping/livox_ros/build/livox_ros_driver2', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'shenyi'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/qoder/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/shenyi'), ('CHROME_DESKTOP', 'qoder.desktop'), ('OLDPWD', '/home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/build'), ('DISABLE_AUTO_UPDATE', 'true'), ('TERM_PROGRAM_VERSION', '1.106.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/qoder.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/qoder/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/qoder/qoder'), ('MANAGERPID', '2005'), ('npm_config_yes', 'true'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2180'), ('BUNDLED_DEBUGPY_PATH', '/home/shenyi/.qoder/extensions/ms-python.debugpy-2025.14.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '9574'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'shenyi'), ('JOURNAL_STREAM', '8:5703'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'shenyi'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/shenyi/.local/bin:/home/shenyi/.local/bin:/opt/ros/humble/bin:/home/shenyi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/shenyi/.qoder/extensions/ms-python.debugpy-2025.14.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/shenyi-ThinkBook-14-G8-IRL:@/tmp/.ICE-unix/2149,unix/shenyi-ThinkBook-14-G8-IRL:/tmp/.ICE-unix/2149'), ('INVOCATION_ID', 'f5c5b64790944e40aa86bc745f2af2f6'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/shenyi/.qoder/extensions/ms-python.debugpy-2025.14.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-84753eee45d3c84b.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/shenyi/.config/Qoder/User/workspaceStorage/3b6230845eabc637dc0f1df13e4bb39d/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BMV7T3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1f085aa628.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QODER_IDE', '1'), ('PYTEST_DISABLE_PLUGIN_AUTOLOAD', '1'), ('QODER_AGENT', 'true'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/shenyi/flio_mapping/livox_ros/build/livox_ros_driver2'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('PIP_NO_INPUT', 'true'), ('FEATURE_FLAGS', '{"welcomeFirstLaunchKey":"qoder.firstLaunch","welcomeOnboardingUseCustomStyle":false,"questModeSupportRemote":true,"questModeSupportMarketPlace":true,"currentPlanTitleKey":"application.config.general.plan.currentPlan.title","enableCreditUsage":true,"authUserPlanLocale":false,"creditUsageFromQauth":true,"hasDedicatedUrlSetting":false,"showWelcomeMessage":false,"showModelTierSelector":true,"showModelSelector":false,"showEnterpriseModels":true,"preferredLanguageSupportOnlyZhAndEn":false,"enableSecurityFilter":false,"enableCodeChanges":false,"enableGitCommit":false,"defaultBigModelEndpoint":"https://center.qoder.sh","defaultDynamicEndpoint":"https://api2.qoder.sh","defaultLoginBaseUrl":"https://qoder.com/device/selectAccounts","defaultOpenApiBaseUrl":"https://openapi.qoder.sh","defaultQuestServerEndpoint":"https://qts2.qoder.sh","supportOrganizationCommand":false,"qoderDirectAuth":true,"liveVoiceUseQcs":true,"feedbackMethodIsEmail":true,"supportVoiceInput":true,"supportSecurity":true,"isQoderByokType":true,"supportPersonalTokenLogin":false,"supportQoderPatLogin":false,"pendingQueryNamespace":"qoder","supportExpertsMode":true,"showAIGeneratedDisclaimer":false,"questSupportSupabase":true,"enableRegionDiscovery":true,"regionCacheOverridesStaticEndpoints":false,"marketplaceRedirtDedicatedUrl":false,"lingmaDataCompatible":false,"onboardingDefaultLanguage":"en","supportLiteFreeModel":true,"supportTitleBarCampaign":false,"commit":"74db3afcdca97fe9616835c523658a89076a0a96","date":"2026-08-06T13:22:55.384Z","checksums":{"vs/base/parts/sandbox/electron-browser/preload.js":"0QWzezIu7ff8abTSU6ZRHK5bvK+z/LonvmerDDyJiAA","vs/workbench/workbench.desktop.main.js":"5GWA+OftmMxv7YBq5JDU92GBv9sn60OvtMQdxEg4KSI","vs/workbench/workbench.desktop.main.css":"8qVdi8EfaTfI0+2My584tkDKjEvELvjtUvWbS0ot36A","lingma/agents-window/agents-window.desktop.main.js":"qJPNhF9IQjQO7v7JpBPRoK/tViDzwEaFyyMG93E0gmc","lingma/agents-window/agents-window.desktop.main.css":"rQtTjj+0rmOfHk0oak3wyHisERjyk6CaoEYmjvPRWmk","lingma/agents-window/electron-browser/agents-window.html":"c8/YP7lYw1GiVEOBOeJZRXS13deovkyjQbzdyzJ8NqI","lingma/agents-window/electron-browser/agents-window.js":"wUcgLxXM1GKngkVtpk0hWQRTHBQNxpTPZo9VMcHhut4","lingma/aura-buddy/electron-browser/aura-buddy-preload.js":"lxmhULqMlLkR635GFLdxJPfCvPYwTDvYUSRNW+q4QT4","lingma/aura-buddy/electron-browser/aura-buddy.html":"UOK30rZMXeXrYPEo+jawAbKKgYh7sBCMFRSqaHHNEFs","lingma/aura-buddy/electron-browser/aura-buddy.css":"pbmkOaFvE0EzEKuLxL+vPiJg2gfxTRE3gV8aKkIK/48","lingma/aura-buddy/electron-browser/aura-buddy.js":"5kC2Z3XNdcaAkhw99u3ytims5bO+/kdFrV2xAh86qRw","lingma/browser/contrib/liveVoice/voiceCaptureWorklet.js":"mFS0f+R9k29YvMrxwtqrr8bFkkXNlEVgpZqrmFO0EQs","vs/workbench/api/node/extensionHostProcess.js":"WrYpQxizLRyjfeUhi8B7Og8ItdRGjDcJ/xYE7zSUuPM","vs/code/electron-browser/workbench/workbench.html":"R3O3k9xFdBrpkfWkEN/WjOtu2PG4S8jsxFhsf5psyfs","vs/code/electron-browser/workbench/workbench.js":"d9HZaTX1eKft+N0xyJppUP2/pJNEUgWTKjFx+GtG6mQ"},"version":"1.23.0"}'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.080077] (livox_ros_driver2) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099980] (-) TimerEvent: {}
+[0.142141] (livox_ros_driver2) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.147702] (livox_ros_driver2) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.200163] (-) TimerEvent: {}
+[0.227589] (livox_ros_driver2) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.236513] (livox_ros_driver2) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.236996] (livox_ros_driver2) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.237391] (livox_ros_driver2) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.240394] (livox_ros_driver2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.300295] (-) TimerEvent: {}
+[0.334368] (livox_ros_driver2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.346892] (livox_ros_driver2) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.347348] (livox_ros_driver2) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.348039] (livox_ros_driver2) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.349091] (livox_ros_driver2) StdoutLine: {'line': b'-- livox_ros_driver2 version: 1.2.4\n'}
+[0.350295] (livox_ros_driver2) StdoutLine: {'line': b'-- Found ament_cmake_auto: 1.3.14 (/opt/ros/humble/share/ament_cmake_auto/cmake)\n'}
+[0.400425] (-) TimerEvent: {}
+[0.482249] (livox_ros_driver2) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.500565] (-) TimerEvent: {}
+[0.529219] (livox_ros_driver2) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.600715] (-) TimerEvent: {}
+[0.639623] (livox_ros_driver2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.645883] (livox_ros_driver2) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.672007] (livox_ros_driver2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.700856] (-) TimerEvent: {}
+[0.746319] (livox_ros_driver2) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.747714] (livox_ros_driver2) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.801008] (-) TimerEvent: {}
+[0.831202] (livox_ros_driver2) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.857271] (livox_ros_driver2) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.891541] (livox_ros_driver2) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.895979] (livox_ros_driver2) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.901088] (-) TimerEvent: {}
+[0.998556] (livox_ros_driver2) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.998864] (livox_ros_driver2) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.001190] (-) TimerEvent: {}
+[1.084768] (livox_ros_driver2) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.086699] (livox_ros_driver2) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.101335] (-) TimerEvent: {}
+[1.195148] (livox_ros_driver2) StdoutLine: {'line': b"-- Checking for module 'eigen3'\n"}
+[1.201457] (-) TimerEvent: {}
+[1.208009] (livox_ros_driver2) StdoutLine: {'line': b'--   Found eigen3, version 3.4.0\n'}
+[1.254412] (livox_ros_driver2) StdoutLine: {'line': b'-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") \n'}
+[1.254787] (livox_ros_driver2) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[1.280868] (livox_ros_driver2) StdoutLine: {'line': b"-- Checking for module 'flann'\n"}
+[1.295609] (livox_ros_driver2) StdoutLine: {'line': b'--   Found flann, version 1.9.1\n'}
+[1.301661] (-) TimerEvent: {}
+[1.346123] (livox_ros_driver2) StdoutLine: {'line': b'-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  \n'}
+[1.346312] (livox_ros_driver2) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)\n'}
+[1.401846] (-) TimerEvent: {}
+[1.502050] (-) TimerEvent: {}
+[1.602257] (-) TimerEvent: {}
+[1.702445] (-) TimerEvent: {}
+[1.802703] (-) TimerEvent: {}
+[1.903039] (-) TimerEvent: {}
+[2.003387] (-) TimerEvent: {}
+[2.103736] (-) TimerEvent: {}
+[2.204018] (-) TimerEvent: {}
+[2.304225] (-) TimerEvent: {}
+[2.404416] (-) TimerEvent: {}
+[2.504628] (-) TimerEvent: {}
+[2.511776] (livox_ros_driver2) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[2.536713] (livox_ros_driver2) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.25\n'}
+[2.598192] (livox_ros_driver2) StdoutLine: {'line': b'-- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  \n'}
+[2.599914] (livox_ros_driver2) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.604799] (-) TimerEvent: {}
+[2.700199] (livox_ros_driver2) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[2.704926] (-) TimerEvent: {}
+[2.805198] (-) TimerEvent: {}
+[2.824351] (livox_ros_driver2) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[2.829986] (livox_ros_driver2) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.836149] (livox_ros_driver2) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[2.905311] (-) TimerEvent: {}
+[2.953262] (livox_ros_driver2) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[3.005416] (-) TimerEvent: {}
+[3.058944] (livox_ros_driver2) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[3.105534] (-) TimerEvent: {}
+[3.161797] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  \n'}
+[3.162301] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  \n'}
+[3.162889] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  \n'}
+[3.163448] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  \n'}
+[3.163997] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  \n'}
+[3.164670] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  \n'}
+[3.164950] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_2D: /usr/include/pcl-1.12  \n'}
+[3.165074] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_GEOMETRY: /usr/include/pcl-1.12  \n'}
+[3.165721] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  \n'}
+[3.166342] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  \n'}
+[3.166898] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  \n'}
+[3.167585] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  \n'}
+[3.168159] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  \n'}
+[3.168702] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  \n'}
+[3.169427] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  \n'}
+[3.169995] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  \n'}
+[3.170711] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  \n'}
+[3.171262] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  \n'}
+[3.171808] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  \n'}
+[3.172421] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  \n'}
+[3.173050] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  \n'}
+[3.173205] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_MODELER: /usr/include/pcl-1.12  \n'}
+[3.173382] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  \n'}
+[3.173927] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  \n'}
+[3.174633] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  \n'}
+[3.193103] (livox_ros_driver2) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[3.194154] (livox_ros_driver2) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[3.194324] (livox_ros_driver2) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[3.205772] (-) TimerEvent: {}
+[3.302417] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") \n'}
+[3.303920] (livox_ros_driver2) StdoutLine: {'line': b"-- Checking for module 'apr-1'\n"}
+[3.305862] (-) TimerEvent: {}
+[3.337666] (livox_ros_driver2) StdoutLine: {'line': b'--   Found apr-1, version 1.7.0\n'}
+[3.406038] (livox_ros_driver2) StderrLine: {'line': b'/usr/include/apr-1.0\n'}
+[3.406609] (-) TimerEvent: {}
+[3.406696] (livox_ros_driver2) StderrLine: {'line': b'apr-1\n'}
+[3.506740] (-) TimerEvent: {}
+[3.606938] (-) TimerEvent: {}
+[3.626194] (livox_ros_driver2) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[3.707057] (-) TimerEvent: {}
+[3.807276] (-) TimerEvent: {}
+[3.845760] (livox_ros_driver2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.907396] (-) TimerEvent: {}
+[4.007665] (-) TimerEvent: {}
+[4.099565] (livox_ros_driver2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.107757] (-) TimerEvent: {}
+[4.118084] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[4.119189] (livox_ros_driver2) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[4.151750] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[4.152017] (livox_ros_driver2) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[4.152145] (livox_ros_driver2) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[4.152260] (livox_ros_driver2) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[4.182355] (livox_ros_driver2) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[4.207858] (-) TimerEvent: {}
+[4.280978] (livox_ros_driver2) StdoutLine: {'line': b'-- Platform: x86_64\n'}
+[4.290732] (livox_ros_driver2) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[4.306442] (livox_ros_driver2) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[4.307952] (-) TimerEvent: {}
+[4.309774] (livox_ros_driver2) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[4.310409] (livox_ros_driver2) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/shenyi/flio_mapping/livox_ros/src/livox_ros_driver2/livox_sdk/include;/home/shenyi/flio_mapping/livox_ros/src/livox_ros_driver2/3rdparty;/home/shenyi/flio_mapping/livox_ros/src/livox_ros_driver2/src\n'}
+[4.310575] (livox_ros_driver2) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[4.313561] (livox_ros_driver2) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[4.313883] (livox_ros_driver2) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[4.314090] (livox_ros_driver2) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[4.315151] (livox_ros_driver2) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[4.315788] (livox_ros_driver2) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[4.318842] (livox_ros_driver2) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[4.318978] (livox_ros_driver2) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[4.319405] (livox_ros_driver2) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[4.321523] (livox_ros_driver2) StdoutLine: {'line': b'-- Configuring done\n'}
+[4.369263] (livox_ros_driver2) StdoutLine: {'line': b'-- Generating done\n'}
+[4.383131] (livox_ros_driver2) StdoutLine: {'line': b'-- Build files have been written to: /home/shenyi/flio_mapping/livox_ros/build/livox_ros_driver2\n'}
+[4.398227] (livox_ros_driver2) CommandEnded: {'returncode': 0}
+[4.399042] (livox_ros_driver2) JobProgress: {'identifier': 'livox_ros_driver2', 'progress': 'build'}
+[4.399658] (livox_ros_driver2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shenyi/flio_mapping/livox_ros/build/livox_ros_driver2', '--', '-j16', '-l16'], 'cwd': '/home/shenyi/flio_mapping/livox_ros/build/livox_ros_driver2', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'shenyi'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/qoder/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/shenyi'), ('CHROME_DESKTOP', 'qoder.desktop'), ('OLDPWD', '/home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/build'), ('DISABLE_AUTO_UPDATE', 'true'), ('TERM_PROGRAM_VERSION', '1.106.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/qoder.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/qoder/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/qoder/qoder'), ('MANAGERPID', '2005'), ('npm_config_yes', 'true'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2180'), ('BUNDLED_DEBUGPY_PATH', '/home/shenyi/.qoder/extensions/ms-python.debugpy-2025.14.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '9574'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'shenyi'), ('JOURNAL_STREAM', '8:5703'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'shenyi'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/shenyi/.local/bin:/home/shenyi/.local/bin:/opt/ros/humble/bin:/home/shenyi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/shenyi/.qoder/extensions/ms-python.debugpy-2025.14.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/shenyi-ThinkBook-14-G8-IRL:@/tmp/.ICE-unix/2149,unix/shenyi-ThinkBook-14-G8-IRL:/tmp/.ICE-unix/2149'), ('INVOCATION_ID', 'f5c5b64790944e40aa86bc745f2af2f6'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/shenyi/.qoder/extensions/ms-python.debugpy-2025.14.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-84753eee45d3c84b.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/shenyi/.config/Qoder/User/workspaceStorage/3b6230845eabc637dc0f1df13e4bb39d/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BMV7T3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1f085aa628.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QODER_IDE', '1'), ('PYTEST_DISABLE_PLUGIN_AUTOLOAD', '1'), ('QODER_AGENT', 'true'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/shenyi/flio_mapping/livox_ros/build/livox_ros_driver2'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('PIP_NO_INPUT', 'true'), ('FEATURE_FLAGS', '{"welcomeFirstLaunchKey":"qoder.firstLaunch","welcomeOnboardingUseCustomStyle":false,"questModeSupportRemote":true,"questModeSupportMarketPlace":true,"currentPlanTitleKey":"application.config.general.plan.currentPlan.title","enableCreditUsage":true,"authUserPlanLocale":false,"creditUsageFromQauth":true,"hasDedicatedUrlSetting":false,"showWelcomeMessage":false,"showModelTierSelector":true,"showModelSelector":false,"showEnterpriseModels":true,"preferredLanguageSupportOnlyZhAndEn":false,"enableSecurityFilter":false,"enableCodeChanges":false,"enableGitCommit":false,"defaultBigModelEndpoint":"https://center.qoder.sh","defaultDynamicEndpoint":"https://api2.qoder.sh","defaultLoginBaseUrl":"https://qoder.com/device/selectAccounts","defaultOpenApiBaseUrl":"https://openapi.qoder.sh","defaultQuestServerEndpoint":"https://qts2.qoder.sh","supportOrganizationCommand":false,"qoderDirectAuth":true,"liveVoiceUseQcs":true,"feedbackMethodIsEmail":true,"supportVoiceInput":true,"supportSecurity":true,"isQoderByokType":true,"supportPersonalTokenLogin":false,"supportQoderPatLogin":false,"pendingQueryNamespace":"qoder","supportExpertsMode":true,"showAIGeneratedDisclaimer":false,"questSupportSupabase":true,"enableRegionDiscovery":true,"regionCacheOverridesStaticEndpoints":false,"marketplaceRedirtDedicatedUrl":false,"lingmaDataCompatible":false,"onboardingDefaultLanguage":"en","supportLiteFreeModel":true,"supportTitleBarCampaign":false,"commit":"74db3afcdca97fe9616835c523658a89076a0a96","date":"2026-08-06T13:22:55.384Z","checksums":{"vs/base/parts/sandbox/electron-browser/preload.js":"0QWzezIu7ff8abTSU6ZRHK5bvK+z/LonvmerDDyJiAA","vs/workbench/workbench.desktop.main.js":"5GWA+OftmMxv7YBq5JDU92GBv9sn60OvtMQdxEg4KSI","vs/workbench/workbench.desktop.main.css":"8qVdi8EfaTfI0+2My584tkDKjEvELvjtUvWbS0ot36A","lingma/agents-window/agents-window.desktop.main.js":"qJPNhF9IQjQO7v7JpBPRoK/tViDzwEaFyyMG93E0gmc","lingma/agents-window/agents-window.desktop.main.css":"rQtTjj+0rmOfHk0oak3wyHisERjyk6CaoEYmjvPRWmk","lingma/agents-window/electron-browser/agents-window.html":"c8/YP7lYw1GiVEOBOeJZRXS13deovkyjQbzdyzJ8NqI","lingma/agents-window/electron-browser/agents-window.js":"wUcgLxXM1GKngkVtpk0hWQRTHBQNxpTPZo9VMcHhut4","lingma/aura-buddy/electron-browser/aura-buddy-preload.js":"lxmhULqMlLkR635GFLdxJPfCvPYwTDvYUSRNW+q4QT4","lingma/aura-buddy/electron-browser/aura-buddy.html":"UOK30rZMXeXrYPEo+jawAbKKgYh7sBCMFRSqaHHNEFs","lingma/aura-buddy/electron-browser/aura-buddy.css":"pbmkOaFvE0EzEKuLxL+vPiJg2gfxTRE3gV8aKkIK/48","lingma/aura-buddy/electron-browser/aura-buddy.js":"5kC2Z3XNdcaAkhw99u3ytims5bO+/kdFrV2xAh86qRw","lingma/browser/contrib/liveVoice/voiceCaptureWorklet.js":"mFS0f+R9k29YvMrxwtqrr8bFkkXNlEVgpZqrmFO0EQs","vs/workbench/api/node/extensionHostProcess.js":"WrYpQxizLRyjfeUhi8B7Og8ItdRGjDcJ/xYE7zSUuPM","vs/code/electron-browser/workbench/workbench.html":"R3O3k9xFdBrpkfWkEN/WjOtu2PG4S8jsxFhsf5psyfs","vs/code/electron-browser/workbench/workbench.js":"d9HZaTX1eKft+N0xyJppUP2/pJNEUgWTKjFx+GtG6mQ"},"version":"1.23.0"}'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[4.408080] (-) TimerEvent: {}
+[4.450397] (livox_ros_driver2) StdoutLine: {'line': b'[  1%] Generating C code for ROS interfaces\n'}
+[4.469947] (livox_ros_driver2) StdoutLine: {'line': b'[  3%] Building CXX object CMakeFiles/livox_ros_driver2_node.dir/rclcpp_components/node_main_livox_ros_driver2_node.cpp.o\n'}
+[4.470611] (livox_ros_driver2) StdoutLine: {'line': b'[  5%] Generating C++ code for ROS interfaces\n'}
+[4.472489] (livox_ros_driver2) StdoutLine: {'line': b'[  6%] Generating Rust code for ROS interfaces\n'}
+[4.485892] (livox_ros_driver2) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_symlink_livox_ros_driver2\n'}
+[4.508204] (-) TimerEvent: {}
+[4.608453] (-) TimerEvent: {}
+[4.645555] (livox_ros_driver2) StdoutLine: {'line': b'running egg_info\n'}
+[4.646377] (livox_ros_driver2) StdoutLine: {'line': b'creating livox_ros_driver2.egg-info\n'}
+[4.646676] (livox_ros_driver2) StdoutLine: {'line': b'writing livox_ros_driver2.egg-info/PKG-INFO\n'}
+[4.646972] (livox_ros_driver2) StdoutLine: {'line': b'writing dependency_links to livox_ros_driver2.egg-info/dependency_links.txt\n'}
+[4.647130] (livox_ros_driver2) StdoutLine: {'line': b'writing top-level names to livox_ros_driver2.egg-info/top_level.txt\n'}
+[4.647300] (livox_ros_driver2) StdoutLine: {'line': b"writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'\n"}
+[4.650109] (livox_ros_driver2) StdoutLine: {'line': b"reading manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'\n"}
+[4.650651] (livox_ros_driver2) StdoutLine: {'line': b"writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'\n"}
+[4.680974] (livox_ros_driver2) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_build_livox_ros_driver2_egg\n'}
+[4.708597] (-) TimerEvent: {}
+[4.796721] (livox_ros_driver2) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/livox_interfaces2__rosidl_generator_c.dir/rosidl_generator_c/livox_ros_driver2/msg/detail/custom_msg__functions.c.o\n'}
+[4.798960] (livox_ros_driver2) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/livox_interfaces2__rosidl_generator_c.dir/rosidl_generator_c/livox_ros_driver2/msg/detail/custom_point__functions.c.o\n'}
+[4.808590] (livox_ros_driver2) StdoutLine: {'line': b'[ 10%] Built target livox_interfaces2__cpp\n'}
+[4.808739] (-) TimerEvent: {}
+[4.816717] (livox_ros_driver2) StdoutLine: {'line': b'[ 12%] Generating C++ introspection for ROS interfaces\n'}
+[4.819735] (livox_ros_driver2) StdoutLine: {'line': b'[ 15%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[4.819854] (livox_ros_driver2) StdoutLine: {'line': b'[ 15%] Generating C++ type support dispatch for ROS interfaces\n'}
+[4.859292] (livox_ros_driver2) StdoutLine: {'line': b'[ 17%] Linking C shared library liblivox_ros_driver2__rosidl_generator_c.so\n'}
+[4.900134] (livox_ros_driver2) StdoutLine: {'line': b'[ 17%] Built target livox_interfaces2__rosidl_generator_c\n'}
+[4.907512] (livox_ros_driver2) StdoutLine: {'line': b'[ 18%] Generating C type support for eProsima Fast-RTPS\n'}
+[4.908891] (livox_ros_driver2) StdoutLine: {'line': b'[ 18%] Built target livox_interfaces2__rs\n'}
+[4.909008] (-) TimerEvent: {}
+[4.910377] (livox_ros_driver2) StdoutLine: {'line': b'[ 20%] Generating C type support dispatch for ROS interfaces\n'}
+[4.910470] (livox_ros_driver2) StdoutLine: {'line': b'[ 22%] Generating C introspection for ROS interfaces\n'}
+[5.009104] (-) TimerEvent: {}
+[5.109262] (-) TimerEvent: {}
+[5.167127] (livox_ros_driver2) StdoutLine: {'line': b'[ 24%] Building CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_c.dir/rosidl_typesupport_c/livox_ros_driver2/msg/custom_msg__type_support.cpp.o\n'}
+[5.168219] (livox_ros_driver2) StdoutLine: {'line': b'[ 25%] Building CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_c.dir/rosidl_typesupport_c/livox_ros_driver2/msg/custom_point__type_support.cpp.o\n'}
+[5.178853] (livox_ros_driver2) StdoutLine: {'line': b'[ 27%] Building CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/livox_ros_driver2/msg/custom_point__type_support.cpp.o\n'}
+[5.181140] (livox_ros_driver2) StdoutLine: {'line': b'[ 29%] Building CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/livox_ros_driver2/msg/custom_msg__type_support.cpp.o\n'}
+[5.189037] (livox_ros_driver2) StdoutLine: {'line': b'[ 31%] Building CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/livox_ros_driver2/msg/detail/custom_msg__type_support.cpp.o\n'}
+[5.191765] (livox_ros_driver2) StdoutLine: {'line': b'[ 32%] Linking CXX shared library liblivox_ros_driver2__rosidl_typesupport_c.so\n'}
+[5.192032] (livox_ros_driver2) StdoutLine: {'line': b'[ 34%] Building CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/livox_ros_driver2/msg/detail/custom_point__type_support.cpp.o\n'}
+[5.193023] (livox_ros_driver2) StdoutLine: {'line': b'[ 36%] Building CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/livox_ros_driver2/msg/detail/custom_point__type_support_c.cpp.o\n'}
+[5.194208] (livox_ros_driver2) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/livox_ros_driver2/msg/detail/custom_msg__type_support_c.cpp.o\n'}
+[5.209365] (-) TimerEvent: {}
+[5.224567] (livox_ros_driver2) StdoutLine: {'line': b'[ 37%] Built target livox_interfaces2__rosidl_typesupport_c\n'}
+[5.272208] (livox_ros_driver2) StdoutLine: {'line': b'[ 39%] Building C object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/livox_ros_driver2/msg/detail/custom_point__type_support.c.o\n'}
+[5.276088] (livox_ros_driver2) StdoutLine: {'line': b'[ 41%] Building C object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/livox_ros_driver2/msg/detail/custom_msg__type_support.c.o\n'}
+[5.306720] (livox_ros_driver2) StdoutLine: {'line': b'[ 43%] Linking C shared library liblivox_ros_driver2__rosidl_typesupport_introspection_c.so\n'}
+[5.309481] (-) TimerEvent: {}
+[5.336495] (livox_ros_driver2) StdoutLine: {'line': b'[ 43%] Built target livox_interfaces2__rosidl_typesupport_introspection_c\n'}
+[5.350109] (livox_ros_driver2) StdoutLine: {'line': b'[ 44%] Building CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/livox_ros_driver2/msg/detail/dds_fastrtps/custom_point__type_support.cpp.o\n'}
+[5.353370] (livox_ros_driver2) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/livox_ros_driver2/msg/detail/dds_fastrtps/custom_msg__type_support.cpp.o\n'}
+[5.409242] (livox_ros_driver2) StdoutLine: {'line': b'[ 48%] Linking CXX shared library liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so\n'}
+[5.409546] (-) TimerEvent: {}
+[5.459392] (livox_ros_driver2) StdoutLine: {'line': b'[ 50%] Linking CXX shared library liblivox_ros_driver2__rosidl_typesupport_cpp.so\n'}
+[5.466928] (livox_ros_driver2) StdoutLine: {'line': b'[ 50%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_c\n'}
+[5.493382] (livox_ros_driver2) StdoutLine: {'line': b'[ 50%] Built target livox_interfaces2__rosidl_typesupport_cpp\n'}
+[5.509649] (-) TimerEvent: {}
+[5.515783] (livox_ros_driver2) StdoutLine: {'line': b'[ 51%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/livox_ros_driver2.cpp.o\n'}
+[5.516582] (livox_ros_driver2) StdoutLine: {'line': b'[ 55%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/lds.cpp.o\n'}
+[5.516738] (livox_ros_driver2) StdoutLine: {'line': b'[ 55%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/driver_node.cpp.o\n'}
+[5.517493] (livox_ros_driver2) StdoutLine: {'line': b'[ 56%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/semaphore.cpp.o\n'}
+[5.518982] (livox_ros_driver2) StdoutLine: {'line': b'[ 58%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/lddc.cpp.o\n'}
+[5.519141] (livox_ros_driver2) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/lds_lidar.cpp.o\n'}
+[5.519216] (livox_ros_driver2) StdoutLine: {'line': b'[ 62%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/comm.cpp.o\n'}
+[5.520053] (livox_ros_driver2) StdoutLine: {'line': b'[ 63%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/ldq.cpp.o\n'}
+[5.522838] (livox_ros_driver2) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/lidar_imu_data_queue.cpp.o\n'}
+[5.523066] (livox_ros_driver2) StdoutLine: {'line': b'[ 67%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/cache_index.cpp.o\n'}
+[5.526494] (livox_ros_driver2) StdoutLine: {'line': b'[ 68%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/pub_handler.cpp.o\n'}
+[5.582453] (livox_ros_driver2) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/parse_cfg_file/parse_cfg_file.cpp.o\n'}
+[5.609851] (-) TimerEvent: {}
+[5.677829] (livox_ros_driver2) StdoutLine: {'line': b'[ 72%] Linking CXX shared library liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so\n'}
+[5.704743] (livox_ros_driver2) StdoutLine: {'line': b'[ 74%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/parse_cfg_file/parse_livox_lidar_cfg.cpp.o\n'}
+[5.710874] (-) TimerEvent: {}
+[5.774080] (livox_ros_driver2) StdoutLine: {'line': b'[ 74%] Built target livox_interfaces2__rosidl_typesupport_introspection_cpp\n'}
+[5.784459] (livox_ros_driver2) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/call_back/lidar_common_callback.cpp.o\n'}
+[5.810980] (-) TimerEvent: {}
+[5.879394] (livox_ros_driver2) StdoutLine: {'line': b'[ 77%] Linking CXX shared library liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so\n'}
+[5.913648] (-) TimerEvent: {}
+[5.914102] (livox_ros_driver2) StdoutLine: {'line': b'[ 79%] Building CXX object CMakeFiles/livox_ros_driver2.dir/src/call_back/livox_lidar_callback.cpp.o\n'}
+[5.989550] (livox_ros_driver2) StdoutLine: {'line': b'[ 79%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_cpp\n'}
+[6.004455] (livox_ros_driver2) StdoutLine: {'line': b'[ 79%] Built target livox_interfaces2\n'}
+[6.013735] (-) TimerEvent: {}
+[6.019692] (livox_ros_driver2) StdoutLine: {'line': b'[ 81%] Generating Python code for ROS interfaces\n'}
+[6.113837] (-) TimerEvent: {}
+[6.214142] (-) TimerEvent: {}
+[6.314321] (-) TimerEvent: {}
+[6.414488] (-) TimerEvent: {}
+[6.514633] (-) TimerEvent: {}
+[6.546266] (livox_ros_driver2) StdoutLine: {'line': b'[ 81%] Built target livox_interfaces2__py\n'}
+[6.566149] (livox_ros_driver2) StdoutLine: {'line': b'[ 82%] Building C object CMakeFiles/livox_interfaces2__rosidl_generator_py.dir/rosidl_generator_py/livox_ros_driver2/msg/_custom_msg_s.c.o\n'}
+[6.569223] (livox_ros_driver2) StdoutLine: {'line': b'[ 84%] Building C object CMakeFiles/livox_interfaces2__rosidl_generator_py.dir/rosidl_generator_py/livox_ros_driver2/msg/_custom_point_s.c.o\n'}
+[6.614750] (-) TimerEvent: {}
+[6.675530] (livox_ros_driver2) StdoutLine: {'line': b'[ 86%] Linking C shared library rosidl_generator_py/livox_ros_driver2/liblivox_interfaces2__rosidl_generator_py.so\n'}
+[6.706392] (livox_ros_driver2) StdoutLine: {'line': b'[ 86%] Built target livox_interfaces2__rosidl_generator_py\n'}
+[6.714845] (-) TimerEvent: {}
+[6.719921] (livox_ros_driver2) StdoutLine: {'line': b'[ 87%] Building C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[6.720072] (livox_ros_driver2) StdoutLine: {'line': b'[ 89%] Building C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_c.c.o\n'}
+[6.726124] (livox_ros_driver2) StdoutLine: {'line': b'[ 91%] Building C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[6.786638] (livox_ros_driver2) StdoutLine: {'line': b'[ 93%] Linking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.810242] (livox_ros_driver2) StdoutLine: {'line': b'[ 94%] Linking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.814492] (livox_ros_driver2) StdoutLine: {'line': b'[ 94%] Built target livox_ros_driver2__rosidl_typesupport_introspection_c__pyext\n'}
+[6.814933] (-) TimerEvent: {}
+[6.820369] (livox_ros_driver2) StdoutLine: {'line': b'[ 96%] Linking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.850079] (livox_ros_driver2) StdoutLine: {'line': b'[ 96%] Built target livox_ros_driver2__rosidl_typesupport_c__pyext\n'}
+[6.861494] (livox_ros_driver2) StdoutLine: {'line': b'[ 96%] Built target livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext\n'}
+[6.915056] (-) TimerEvent: {}
+[7.015319] (-) TimerEvent: {}
+[7.115542] (-) TimerEvent: {}
+[7.215735] (-) TimerEvent: {}
+[7.315923] (-) TimerEvent: {}
+[7.416175] (-) TimerEvent: {}
+[7.516361] (-) TimerEvent: {}
+[7.616591] (-) TimerEvent: {}
+[7.672646] (livox_ros_driver2) StdoutLine: {'line': b'[ 98%] Linking CXX executable livox_ros_driver2_node\n'}
+[7.716689] (-) TimerEvent: {}
+[7.769398] (livox_ros_driver2) StdoutLine: {'line': b'[ 98%] Built target livox_ros_driver2_node\n'}
+[7.816800] (-) TimerEvent: {}
+[7.917024] (-) TimerEvent: {}
+[8.017305] (-) TimerEvent: {}
+[8.117543] (-) TimerEvent: {}
+[8.217716] (-) TimerEvent: {}
+[8.317909] (-) TimerEvent: {}
+[8.418139] (-) TimerEvent: {}
+[8.518379] (-) TimerEvent: {}
+[8.618608] (-) TimerEvent: {}
+[8.718798] (-) TimerEvent: {}
+[8.819019] (-) TimerEvent: {}
+[8.919250] (-) TimerEvent: {}
+[9.019482] (-) TimerEvent: {}
+[9.119727] (-) TimerEvent: {}
+[9.219915] (-) TimerEvent: {}
+[9.320213] (-) TimerEvent: {}
+[9.420439] (-) TimerEvent: {}
+[9.520746] (-) TimerEvent: {}
+[9.620938] (-) TimerEvent: {}
+[9.721130] (-) TimerEvent: {}
+[9.821316] (-) TimerEvent: {}
+[9.921510] (-) TimerEvent: {}
+[10.021702] (-) TimerEvent: {}
+[10.121886] (-) TimerEvent: {}
+[10.222100] (-) TimerEvent: {}
+[10.322378] (-) TimerEvent: {}
+[10.422616] (-) TimerEvent: {}
+[10.522797] (-) TimerEvent: {}
+[10.622985] (-) TimerEvent: {}
+[10.723204] (-) TimerEvent: {}
+[10.823439] (-) TimerEvent: {}
+[10.923679] (-) TimerEvent: {}
+[11.023864] (-) TimerEvent: {}
+[11.124090] (-) TimerEvent: {}
+[11.140189] (livox_ros_driver2) StdoutLine: {'line': b'[100%] Linking CXX shared library liblivox_ros_driver2.so\n'}
+[11.224208] (-) TimerEvent: {}
+[11.324396] (-) TimerEvent: {}
+[11.424593] (-) TimerEvent: {}
+[11.524785] (-) TimerEvent: {}
+[11.624981] (-) TimerEvent: {}
+[11.725206] (-) TimerEvent: {}
+[11.825471] (-) TimerEvent: {}
+[11.925722] (-) TimerEvent: {}
+[12.025913] (-) TimerEvent: {}
+[12.126147] (-) TimerEvent: {}
+[12.169132] (livox_ros_driver2) StdoutLine: {'line': b'[100%] Built target livox_ros_driver2\n'}
+[12.211217] (livox_ros_driver2) CommandEnded: {'returncode': 0}
+[12.212942] (livox_ros_driver2) JobProgress: {'identifier': 'livox_ros_driver2', 'progress': 'install'}
+[12.226331] (-) TimerEvent: {}
+[12.229505] (livox_ros_driver2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/shenyi/flio_mapping/livox_ros/build/livox_ros_driver2'], 'cwd': '/home/shenyi/flio_mapping/livox_ros/build/livox_ros_driver2', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'shenyi'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/qoder/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/shenyi'), ('CHROME_DESKTOP', 'qoder.desktop'), ('OLDPWD', '/home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/build'), ('DISABLE_AUTO_UPDATE', 'true'), ('TERM_PROGRAM_VERSION', '1.106.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/qoder.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/qoder/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/qoder/qoder'), ('MANAGERPID', '2005'), ('npm_config_yes', 'true'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2180'), ('BUNDLED_DEBUGPY_PATH', '/home/shenyi/.qoder/extensions/ms-python.debugpy-2025.14.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '9574'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'shenyi'), ('JOURNAL_STREAM', '8:5703'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'shenyi'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/shenyi/.local/bin:/home/shenyi/.local/bin:/opt/ros/humble/bin:/home/shenyi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/shenyi/.qoder/extensions/ms-python.debugpy-2025.14.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/shenyi-ThinkBook-14-G8-IRL:@/tmp/.ICE-unix/2149,unix/shenyi-ThinkBook-14-G8-IRL:/tmp/.ICE-unix/2149'), ('INVOCATION_ID', 'f5c5b64790944e40aa86bc745f2af2f6'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/shenyi/.qoder/extensions/ms-python.debugpy-2025.14.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-84753eee45d3c84b.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/shenyi/.config/Qoder/User/workspaceStorage/3b6230845eabc637dc0f1df13e4bb39d/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BMV7T3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1f085aa628.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QODER_IDE', '1'), ('PYTEST_DISABLE_PLUGIN_AUTOLOAD', '1'), ('QODER_AGENT', 'true'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/shenyi/flio_mapping/livox_ros/build/livox_ros_driver2'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('PIP_NO_INPUT', 'true'), ('FEATURE_FLAGS', '{"welcomeFirstLaunchKey":"qoder.firstLaunch","welcomeOnboardingUseCustomStyle":false,"questModeSupportRemote":true,"questModeSupportMarketPlace":true,"currentPlanTitleKey":"application.config.general.plan.currentPlan.title","enableCreditUsage":true,"authUserPlanLocale":false,"creditUsageFromQauth":true,"hasDedicatedUrlSetting":false,"showWelcomeMessage":false,"showModelTierSelector":true,"showModelSelector":false,"showEnterpriseModels":true,"preferredLanguageSupportOnlyZhAndEn":false,"enableSecurityFilter":false,"enableCodeChanges":false,"enableGitCommit":false,"defaultBigModelEndpoint":"https://center.qoder.sh","defaultDynamicEndpoint":"https://api2.qoder.sh","defaultLoginBaseUrl":"https://qoder.com/device/selectAccounts","defaultOpenApiBaseUrl":"https://openapi.qoder.sh","defaultQuestServerEndpoint":"https://qts2.qoder.sh","supportOrganizationCommand":false,"qoderDirectAuth":true,"liveVoiceUseQcs":true,"feedbackMethodIsEmail":true,"supportVoiceInput":true,"supportSecurity":true,"isQoderByokType":true,"supportPersonalTokenLogin":false,"supportQoderPatLogin":false,"pendingQueryNamespace":"qoder","supportExpertsMode":true,"showAIGeneratedDisclaimer":false,"questSupportSupabase":true,"enableRegionDiscovery":true,"regionCacheOverridesStaticEndpoints":false,"marketplaceRedirtDedicatedUrl":false,"lingmaDataCompatible":false,"onboardingDefaultLanguage":"en","supportLiteFreeModel":true,"supportTitleBarCampaign":false,"commit":"74db3afcdca97fe9616835c523658a89076a0a96","date":"2026-08-06T13:22:55.384Z","checksums":{"vs/base/parts/sandbox/electron-browser/preload.js":"0QWzezIu7ff8abTSU6ZRHK5bvK+z/LonvmerDDyJiAA","vs/workbench/workbench.desktop.main.js":"5GWA+OftmMxv7YBq5JDU92GBv9sn60OvtMQdxEg4KSI","vs/workbench/workbench.desktop.main.css":"8qVdi8EfaTfI0+2My584tkDKjEvELvjtUvWbS0ot36A","lingma/agents-window/agents-window.desktop.main.js":"qJPNhF9IQjQO7v7JpBPRoK/tViDzwEaFyyMG93E0gmc","lingma/agents-window/agents-window.desktop.main.css":"rQtTjj+0rmOfHk0oak3wyHisERjyk6CaoEYmjvPRWmk","lingma/agents-window/electron-browser/agents-window.html":"c8/YP7lYw1GiVEOBOeJZRXS13deovkyjQbzdyzJ8NqI","lingma/agents-window/electron-browser/agents-window.js":"wUcgLxXM1GKngkVtpk0hWQRTHBQNxpTPZo9VMcHhut4","lingma/aura-buddy/electron-browser/aura-buddy-preload.js":"lxmhULqMlLkR635GFLdxJPfCvPYwTDvYUSRNW+q4QT4","lingma/aura-buddy/electron-browser/aura-buddy.html":"UOK30rZMXeXrYPEo+jawAbKKgYh7sBCMFRSqaHHNEFs","lingma/aura-buddy/electron-browser/aura-buddy.css":"pbmkOaFvE0EzEKuLxL+vPiJg2gfxTRE3gV8aKkIK/48","lingma/aura-buddy/electron-browser/aura-buddy.js":"5kC2Z3XNdcaAkhw99u3ytims5bO+/kdFrV2xAh86qRw","lingma/browser/contrib/liveVoice/voiceCaptureWorklet.js":"mFS0f+R9k29YvMrxwtqrr8bFkkXNlEVgpZqrmFO0EQs","vs/workbench/api/node/extensionHostProcess.js":"WrYpQxizLRyjfeUhi8B7Og8ItdRGjDcJ/xYE7zSUuPM","vs/code/electron-browser/workbench/workbench.html":"R3O3k9xFdBrpkfWkEN/WjOtu2PG4S8jsxFhsf5psyfs","vs/code/electron-browser/workbench/workbench.js":"d9HZaTX1eKft+N0xyJppUP2/pJNEUgWTKjFx+GtG6mQ"},"version":"1.23.0"}'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[12.239870] (livox_ros_driver2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.241067] (livox_ros_driver2) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[12.241432] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/ament_index/resource_index/rosidl_interfaces/livox_ros_driver2\n'}
+[12.261492] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_msg.h\n'}
+[12.278891] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_point.h\n'}
+[12.296442] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__functions.h\n'}
+[12.312962] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__struct.h\n'}
+[12.326593] (-) TimerEvent: {}
+[12.328933] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.h\n'}
+[12.340592] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__functions.h\n'}
+[12.352994] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__struct.h\n'}
+[12.365278] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.h\n'}
+[12.378020] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_generator_c__visibility_control.h\n'}
+[12.389158] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/environment/library_path.sh\n'}
+[12.395715] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/environment/library_path.dsv\n'}
+[12.406443] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_fastrtps_c.h\n'}
+[12.418551] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_fastrtps_c.h\n'}
+[12.426679] (-) TimerEvent: {}
+[12.431984] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[12.446730] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_introspection_c.h\n'}
+[12.463389] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_introspection_c.h\n'}
+[12.479473] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[12.497453] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_msg.hpp\n'}
+[12.507084] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_point.hpp\n'}
+[12.514869] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__builder.hpp\n'}
+[12.524167] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__struct.hpp\n'}
+[12.526759] (-) TimerEvent: {}
+[12.533132] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__traits.hpp\n'}
+[12.547235] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.hpp\n'}
+[12.565430] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__builder.hpp\n'}
+[12.577815] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__struct.hpp\n'}
+[12.592605] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__traits.hpp\n'}
+[12.602751] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.hpp\n'}
+[12.610631] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[12.620172] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.626869] (-) TimerEvent: {}
+[12.627646] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.637381] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[12.644164] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.653706] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.661274] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/environment/pythonpath.sh\n'}
+[12.671696] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/environment/pythonpath.dsv\n'}
+[12.678613] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[12.688812] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[12.706333] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[12.716595] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[12.725551] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/__init__.py\n'}
+[12.726986] (-) TimerEvent: {}
+[12.735086] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_c.c\n'}
+[12.741713] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[12.757656] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[12.772478] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/liblivox_interfaces2__rosidl_generator_py.so\n'}
+[12.782683] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.789811] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.801386] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.813050] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/__init__.py\n'}
+[12.825291] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg.py\n'}
+[12.827120] (-) TimerEvent: {}
+[12.837377] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg_s.c\n'}
+[12.848709] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point.py\n'}
+[12.859919] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point_s.c\n'}
+[12.872014] (livox_ros_driver2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.872504] (livox_ros_driver2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.872758] (livox_ros_driver2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.872892] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/ament_index/resource_index/rust_packages/livox_ros_driver2\n'}
+[12.884353] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/rust/Cargo.toml\n'}
+[12.895093] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/rust/build.rs\n'}
+[12.905998] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/rust/src/lib.rs\n'}
+[12.915518] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/rust/src/msg.rs\n'}
+[12.923319] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/rust/src/msg/rmw.rs\n'}
+[12.927254] (-) TimerEvent: {}
+[12.930513] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomPoint.idl\n'}
+[12.938459] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomMsg.idl\n'}
+[12.946022] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomPoint.msg\n'}
+[12.954747] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomMsg.msg\n'}
+[12.963254] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/livox_ros_driver2/livox_ros_driver2_node\n'}
+[12.971704] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2.so\n'}
+[12.981085] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/config/HAP_config.json\n'}
+[12.994336] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/config/MID360_config.json\n'}
+[13.007018] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/config/display_point_cloud_ROS1.rviz\n'}
+[13.014928] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/config/display_point_cloud_ROS2.rviz\n'}
+[13.024038] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/config/mixed_HAP_MID360_config.json\n'}
+[13.027343] (-) TimerEvent: {}
+[13.030388] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/msg_HAP_launch.py\n'}
+[13.040532] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/msg_MID360_launch.py\n'}
+[13.049882] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/rviz_HAP_launch.py\n'}
+[13.057754] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/rviz_MID360_launch.py\n'}
+[13.065118] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/rviz_mixed.py\n'}
+[13.073668] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/ament_index/resource_index/package_run_dependencies/livox_ros_driver2\n'}
+[13.080243] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/ament_index/resource_index/parent_prefix_path/livox_ros_driver2\n'}
+[13.087683] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/environment/ament_prefix_path.sh\n'}
+[13.097136] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/environment/ament_prefix_path.dsv\n'}
+[13.106886] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/environment/path.sh\n'}
+[13.114960] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/environment/path.dsv\n'}
+[13.127342] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.bash\n'}
+[13.127557] (-) TimerEvent: {}
+[13.140984] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.sh\n'}
+[13.151714] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.zsh\n'}
+[13.163841] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.dsv\n'}
+[13.177358] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/package.dsv\n'}
+[13.190719] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/ament_index/resource_index/packages/livox_ros_driver2\n'}
+[13.202035] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/ament_index/resource_index/rclcpp_components/livox_ros_driver2\n'}
+[13.214003] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake-extras.cmake\n'}
+[13.227733] (-) TimerEvent: {}
+[13.228104] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[13.240617] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[13.249013] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[13.260347] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[13.272675] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[13.283221] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[13.295881] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[13.310121] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2Config.cmake\n'}
+[13.323915] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2Config-version.cmake\n'}
+[13.327852] (-) TimerEvent: {}
+[13.337555] (livox_ros_driver2) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/package.xml\n'}
+[13.348868] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_generator_c.so\n'}
+[13.349172] (livox_ros_driver2) StdoutLine: {'line': b'-- Set runtime path of "/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_generator_c.so" to ""\n'}
+[13.349360] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so\n'}
+[13.349472] (livox_ros_driver2) StdoutLine: {'line': b'-- Set runtime path of "/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[13.349585] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_c.so\n'}
+[13.349731] (livox_ros_driver2) StdoutLine: {'line': b'-- Set runtime path of "/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_c.so" to ""\n'}
+[13.349840] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_c.so\n'}
+[13.349913] (livox_ros_driver2) StdoutLine: {'line': b'-- Set runtime path of "/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_c.so" to ""\n'}
+[13.350011] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so\n'}
+[13.350084] (livox_ros_driver2) StdoutLine: {'line': b'-- Set runtime path of "/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[13.350154] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so\n'}
+[13.350251] (livox_ros_driver2) StdoutLine: {'line': b'-- Set runtime path of "/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[13.350322] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_cpp.so\n'}
+[13.350393] (livox_ros_driver2) StdoutLine: {'line': b'-- Set runtime path of "/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_cpp.so" to ""\n'}
+[13.376503] (livox_ros_driver2) StdoutLine: {'line': b"Listing '/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2'...\n"}
+[13.376704] (livox_ros_driver2) StdoutLine: {'line': b"Compiling '/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/__init__.py'...\n"}
+[13.376800] (livox_ros_driver2) StdoutLine: {'line': b"Listing '/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg'...\n"}
+[13.376889] (livox_ros_driver2) StdoutLine: {'line': b"Compiling '/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/__init__.py'...\n"}
+[13.376966] (livox_ros_driver2) StdoutLine: {'line': b"Compiling '/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg.py'...\n"}
+[13.377042] (livox_ros_driver2) StdoutLine: {'line': b"Compiling '/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point.py'...\n"}
+[13.379877] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_interfaces2__rosidl_generator_py.so\n'}
+[13.380193] (livox_ros_driver2) StdoutLine: {'line': b'-- Set runtime path of "/home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/lib/liblivox_interfaces2__rosidl_generator_py.so" to ""\n'}
+[13.380365] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cExport.cmake\n'}
+[13.380502] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cExport-noconfig.cmake\n'}
+[13.380659] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[13.380792] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[13.380934] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cExport.cmake\n'}
+[13.381008] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[13.381078] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cExport.cmake\n'}
+[13.381148] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[13.381218] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cppExport.cmake\n'}
+[13.381289] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[13.381358] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[13.381429] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[13.381508] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[13.381584] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cppExport.cmake\n'}
+[13.381662] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[13.381732] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_pyExport.cmake\n'}
+[13.381803] (livox_ros_driver2) StdoutLine: {'line': b'-- Installing: /home/shenyi/flio_mapping/livox_ros/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_pyExport-noconfig.cmake\n'}
+[13.382345] (livox_ros_driver2) CommandEnded: {'returncode': 0}
+[13.405271] (livox_ros_driver2) JobEnded: {'identifier': 'livox_ros_driver2', 'rc': 0}
+[13.405735] (-) EventReactorShutdown: {}

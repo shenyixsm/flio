@@ -1,0 +1,1 @@
+/home/shenyi/flio_mapping/livox_ros/build/livox_ros_driver2/rosidl_generator_rs/livox_ros_driver2/rust/build.rs

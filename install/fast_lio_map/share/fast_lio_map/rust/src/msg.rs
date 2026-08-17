@@ -1,0 +1,1 @@
+/home/shenyi/flio_mapping/build/fast_lio_map/rosidl_generator_rs/fast_lio_map/rust/src/msg.rs

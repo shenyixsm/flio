@@ -1,0 +1,131 @@
+pcd2pgm:
+  ros__parameters:
+    # 输入点云文件路径，支持 .pcd 和 .ply；只改变这里即可切换待转换点云。
+    input_file: "/home/shenyi/flio_mapping/maps/demo_map_cleaned.pcd"
+
+    # 点云外参修正 [x, y, z, roll, pitch, yaw]，单位分别为 m/rad。
+    #把输入 PCD 从雷达/里程计相关坐标系修正到 map 栅格生成所需要的坐标姿态。
+    #如果你的 PCD 已经是正的、地面是水平的、Z 轴朝上、XY 平面就是导航平面，就保持
+    odom_to_lidar_odom: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+    # 是否启用 2.5D 可通行性模式；true 时输出更适合足式/人形机器人的 PGM。
+    terrain_mode: true
+#########################################################
+    # Z 过滤模式：
+    # auto: 地形模式不使用全局绝对 Z 裁剪，所有有限点参与分析；障碍高度相对于每个栅格的局部地面计算，适合 U 型地面、多方向坡面和门内高程变化。
+    # absolute: 使用下面的 analysis_z_min/max 和 thre_z_min/max，适合坐标系稳定且需要固定裁剪的场景。
+    z_filter_mode: auto
+
+    # 仅 z_filter_mode: absolute 时生效；地形分析使用的全局绝对 Z 范围。
+    analysis_z_min: -3.0
+    analysis_z_max: 3.0
+#####################################################
+    # 地面估计方式：
+    # percentile: 直接按 ground_percentile 取低分位数。
+    # densest: 先按 Z 聚类，选点数最多的一层。
+    # upper_densest: 先按 Z 聚类，在靠近最低层的候选中选较高且点数足够的一层；适合多段拼接产生下方重影层的点云。
+    ground_estimation_method: upper_densest
+
+    # percentile 模式使用；每个栅格内取该分位数的 Z 值当地面。
+    ground_percentile: 0.20
+
+    # Z 聚类间隔，单位 m；两层地面重影相差约 10cm 时，可设为 0.04~0.07。
+    ground_cluster_tolerance: 0.05
+
+    # 从选中的地面层内部取哪个分位数；0.50 表示取该层中位数，抗噪声更稳。
+    ground_cluster_percentile: 0.50
+
+    # upper_densest 模式下，只在最低层上方该高度范围内选地面，避免把桌面等高处平面当成地面。
+    ground_layer_max_gap: 0.3
+
+    # upper_densest 模式下，候选层点数至少要达到最大点数层的比例；越低越容易选择稀疏上层。
+    ground_layer_count_ratio: 0.55
+
+    # 单个栅格至少需要的点数；不足时保持 unknown，后续可由插值补小洞。
+    min_points_per_cell: 4
+
+    # 人形机器人可跨越/可接受的最大局部高度差；超过会标记为占用。
+    max_step_height: 0.24
+
+    # 从估计周边真实地面向上检查障碍的高度范围；按机器人躯干/膝部安全高度设置。
+    robot_body_height: 1.2
+
+    # 高于地面多少才开始视为障碍候选，过滤地面粗糙度和轻微噪声。
+    obstacle_min_height: 0.05
+
+    # 高于 max_step_height 的点比例阈值；用于硬障碍判断。
+    # 低于 max_step_height 的障碍使用同一阈值归一化候选点比例，生成可见的软代价。
+    obstacle_ratio_threshold: 0.18
+
+    # 低矮物体 lethal 高度，单位 m；0 表示只生成软代价，不封死低台阶。
+    low_obstacle_lethal_height: 0.0
+
+    # 坡度阈值，单位 deg；连续坡面超过 max_slope_traversable 会标记占用。
+    max_slope_traversable: 30.0
+
+    # 坡度超过该值后开始产生灰度代价，单位 deg。
+    slope_cost_start: 20.0
+
+    # 高差/障碍高度超过该值后开始产生灰度代价，单位 m；不要设到 max_step_height，否则低矮台阶不会产生渐进代价。
+    height_cost_start: 0.05
+
+    # 是否启用坡面补偿台阶检测；true 时先拟合局部坡面，再用相对坡面的残差高度判断台阶/障碍。
+    slope_compensation_enabled: true
+
+    # 局部坡面拟合半径，单位为栅格；2 表示在 5x5 邻域内拟合坡面。
+    slope_fit_radius: 2
+
+    # 拟合局部坡面需要的最少有效邻居数；邻居不足时自动回退到原始 8 邻域差分。
+    min_slope_fit_neighbors: 5
+
+    # 是否允许低矮台阶绕过坡度致命判定。
+    # 台阶边缘在栅格图上会形成很大的局部坡度；true 时只要高度差不超过 low_step_slope_bypass_height，就按可通行高代价处理。
+    allow_low_step_slope_bypass: true
+
+    # 低矮台阶坡度绕过高度，单位 m；0 表示自动使用 max_step_height。
+    low_step_slope_bypass_height: 0.0
+
+    # 非致命可通行代价上限；建议小于 map_saver 默认 occupied 阈值 65，避免低矮台阶保存成黑色占用。
+    step_cost_max: 60
+
+    # 高差和坡度代价缩放，通常保持 1.0；增大后 PGM 中灰度障碍更保守。
+    height_cost_scale: 1.0
+    slope_cost_scale: 1.0
+
+    # 空洞填充模式：
+    # unknown: 无点区域保持 unknown，不主动填充。
+    # cost: 只对被有效栅格包围的内部空洞填固定中间代价，地图边界外仍保持 unknown。
+    # interpolate: 对小洞做地面高度插值，再按可通行低/中代价输出。
+    hole_fill_mode: unknown
+
+    # cost 模式下搜索周围有效栅格的半径，单位栅格；值越大，可填的洞越大。
+    hole_fill_radius: 0
+
+    # cost 模式下，周围至少有多少有效栅格才认为这是内部空洞，而不是地图外部未知。
+    hole_fill_min_neighbors: 8
+
+    # cost 模式下写入的中间代价；建议低于 65，避免保存 PGM 时被当成黑色占用。
+    hole_fill_cost: 45
+
+    # interpolate 模式下对无点小洞做反距离地面插值的半径；单位为栅格，0 表示关闭。
+    interp_search_radius: 3
+
+    # 插值所需的最少有效邻居数量。
+    min_interp_neighbors: 4
+
+    # 对占用栅格做离线膨胀；半径单位为栅格，保持端口/topic/保存方式不变。
+    obstacle_inflation_radius: 1
+
+    # 预览点云的 Z 切片；仅 z_filter_mode: absolute 时生效。
+    # auto 模式会发布所有有限点，避免门内或 U 型低处点云在预览中被裁掉。
+    flag_pass_through: false
+    thre_z_min: -4.0
+    thre_z_max: 4.0
+
+    # 预览点云离群点滤波参数。
+    thre_radius: 2.0
+    thres_point_count: 10
+
+    # 输出 OccupancyGrid 分辨率和 topic；保持 map，便于 map_saver_cli 原方式保存 PGM。
+    map_resolution: 0.1
+    map_topic_name: map

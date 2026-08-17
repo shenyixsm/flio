@@ -1,0 +1,126 @@
+[0.008s] Invoking command in '/home/shenyi/flio_mapping/build/pcd2pgm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/shenyi/flio_mapping/src/pcd2pgm -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/shenyi/flio_mapping/install/pcd2pgm
+[0.112s] -- The C compiler identification is GNU 11.4.0
+[0.201s] -- The CXX compiler identification is GNU 11.4.0
+[0.208s] -- Detecting C compiler ABI info
+[0.290s] -- Detecting C compiler ABI info - done
+[0.298s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.299s] -- Detecting C compile features
+[0.299s] -- Detecting C compile features - done
+[0.302s] -- Detecting CXX compiler ABI info
+[0.390s] -- Detecting CXX compiler ABI info - done
+[0.395s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.395s] -- Detecting CXX compile features
+[0.396s] -- Detecting CXX compile features - done
+[0.398s] -- Found ament_cmake_auto: 1.3.14 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.517s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.565s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.675s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.677s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.683s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.691s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.702s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.732s] -- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.734s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.810s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.834s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.866s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.875s] -- Looking for pthread.h
+[0.956s] -- Looking for pthread.h - found
+[0.957s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.036s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.038s] -- Found Threads: TRUE  
+[1.171s] -- Checking for module 'eigen3'
+[1.184s] --   Found eigen3, version 3.4.0
+[1.218s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.218s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.248s] -- Checking for module 'flann'
+[1.260s] --   Found flann, version 1.9.1
+[1.301s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[1.301s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[2.278s] -- Checking for module 'libusb-1.0'
+[2.292s] --   Found libusb-1.0, version 1.0.25
+[2.329s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[2.331s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.398s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.511s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.518s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.524s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.654s] -- Found Qhull version 8.0.2
+[2.780s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.879s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[2.880s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[2.880s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[2.897s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[2.899s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[2.899s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[2.900s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[2.900s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[2.901s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[2.902s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[2.902s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[2.903s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[2.903s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[2.904s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[2.905s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[2.905s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[2.906s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[2.906s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[2.907s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[2.908s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[2.908s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[2.908s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[2.909s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[2.910s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[2.910s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[2.927s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[2.928s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[2.928s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.984s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.994s] -- Added test 'clang_format' to check C / C++ code style
+[2.995s] -- Added test 'clang_tidy' to check C / C++ code style
+[2.995s] -- Added test 'black' to check Python code style
+[2.995s] -- Added test 'xmllint' to check XML markup files
+[2.995s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.997s] -- Configuring done
+[3.056s] -- Generating done
+[3.064s] -- Build files have been written to: /home/shenyi/flio_mapping/build/pcd2pgm
+[3.075s] Invoked command in '/home/shenyi/flio_mapping/build/pcd2pgm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/shenyi/flio_mapping/src/pcd2pgm -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/shenyi/flio_mapping/install/pcd2pgm
+[3.077s] Invoking command in '/home/shenyi/flio_mapping/build/pcd2pgm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/shenyi/flio_mapping/build/pcd2pgm -- -j16 -l16
+[3.131s] [ 25%] [32mBuilding CXX object CMakeFiles/pcd2pgm_node.dir/rclcpp_components/node_main_pcd2pgm_node.cpp.o[0m
+[3.134s] [ 50%] [32mBuilding CXX object CMakeFiles/pcd2pgm.dir/src/pcd2pgm.cpp.o[0m
+[5.241s] [ 75%] [32m[1mLinking CXX executable pcd2pgm_node[0m
+[5.348s] [ 75%] Built target pcd2pgm_node
+[11.076s] [100%] [32m[1mLinking CXX shared library libpcd2pgm.so[0m
+[11.808s] [100%] Built target pcd2pgm
+[11.849s] Invoked command in '/home/shenyi/flio_mapping/build/pcd2pgm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/shenyi/flio_mapping/build/pcd2pgm -- -j16 -l16
+[11.862s] Invoking command in '/home/shenyi/flio_mapping/build/pcd2pgm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/shenyi/flio_mapping/build/pcd2pgm
+[11.873s] -- Install configuration: ""
+[11.873s] -- Execute custom install script
+[11.874s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/lib/pcd2pgm/pcd2pgm_node
+[11.888s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/include/pcd2pgm/pcd2pgm/pcd2pgm.hpp
+[11.902s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/environment/library_path.sh
+[11.912s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/environment/library_path.dsv
+[11.918s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/lib/libpcd2pgm.so
+[11.925s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/config/pcd2pgm.yaml
+[11.933s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/launch/pcd2pgm_launch.py
+[11.941s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/rviz/pcd2pgm.rviz
+[11.949s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/ament_index/resource_index/package_run_dependencies/pcd2pgm
+[11.957s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/ament_index/resource_index/parent_prefix_path/pcd2pgm
+[11.967s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/environment/ament_prefix_path.sh
+[11.975s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/environment/ament_prefix_path.dsv
+[11.982s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/environment/path.sh
+[11.990s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/environment/path.dsv
+[11.997s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/local_setup.bash
+[12.003s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/local_setup.sh
+[12.009s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/local_setup.zsh
+[12.015s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/local_setup.dsv
+[12.023s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/package.dsv
+[12.032s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/ament_index/resource_index/packages/pcd2pgm
+[12.043s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/ament_index/resource_index/rclcpp_components/pcd2pgm
+[12.053s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/cmake/ament_cmake_export_dependencies-extras.cmake
+[12.062s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/cmake/ament_cmake_export_include_directories-extras.cmake
+[12.075s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/cmake/ament_cmake_export_libraries-extras.cmake
+[12.088s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/cmake/pcd2pgmConfig.cmake
+[12.098s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/cmake/pcd2pgmConfig-version.cmake
+[12.109s] -- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/package.xml
+[12.117s] Invoked command in '/home/shenyi/flio_mapping/build/pcd2pgm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/shenyi/flio_mapping/build/pcd2pgm

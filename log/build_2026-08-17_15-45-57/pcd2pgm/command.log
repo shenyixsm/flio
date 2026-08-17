@@ -1,0 +1,4 @@
+Invoking command in '/home/shenyi/flio_mapping/build/pcd2pgm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/shenyi/flio_mapping/build/pcd2pgm -- -j16 -l16
+Invoked command in '/home/shenyi/flio_mapping/build/pcd2pgm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/shenyi/flio_mapping/build/pcd2pgm -- -j16 -l16
+Invoking command in '/home/shenyi/flio_mapping/build/pcd2pgm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/shenyi/flio_mapping/build/pcd2pgm
+Invoked command in '/home/shenyi/flio_mapping/build/pcd2pgm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/shenyi/flio_mapping/build/pcd2pgm
