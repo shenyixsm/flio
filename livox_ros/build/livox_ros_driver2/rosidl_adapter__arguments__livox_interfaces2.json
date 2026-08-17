@@ -1,0 +1,7 @@
+{
+  "package_name": "livox_ros_driver2",
+  "non_idl_tuples": [
+    "/home/shenyi/flio_mapping/livox_ros/src/livox_ros_driver2:msg/CustomPoint.msg",
+    "/home/shenyi/flio_mapping/livox_ros/src/livox_ros_driver2:msg/CustomMsg.msg"
+  ]
+}

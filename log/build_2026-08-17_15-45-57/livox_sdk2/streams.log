@@ -1,0 +1,430 @@
+[0.009s] Invoking command in '/home/shenyi/flio_mapping/build/livox_sdk2': /usr/bin/cmake /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2 -DCMAKE_INSTALL_PREFIX=/home/shenyi/flio_mapping/install/livox_sdk2
+[0.078s] -- The C compiler identification is GNU 11.4.0
+[0.137s] -- The CXX compiler identification is GNU 11.4.0
+[0.170s] -- Detecting C compiler ABI info
+[0.212s] -- Detecting C compiler ABI info - done
+[0.223s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.223s] -- Detecting C compile features
+[0.224s] -- Detecting C compile features - done
+[0.228s] -- Detecting CXX compiler ABI info
+[0.306s] -- Detecting CXX compiler ABI info - done
+[0.312s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.312s] -- Detecting CXX compile features
+[0.313s] -- Detecting CXX compile features - done
+[0.313s] -- main project dir: /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2
+[0.314s] -- main project dir: /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/samples
+[0.316s] -- Configuring done
+[0.330s] -- Generating done
+[0.333s] -- Build files have been written to: /home/shenyi/flio_mapping/build/livox_sdk2
+[0.335s] Invoked command in '/home/shenyi/flio_mapping/build/livox_sdk2' returned '0': /usr/bin/cmake /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2 -DCMAKE_INSTALL_PREFIX=/home/shenyi/flio_mapping/install/livox_sdk2
+[0.336s] Invoking command in '/home/shenyi/flio_mapping/build/livox_sdk2': /usr/bin/cmake --build /home/shenyi/flio_mapping/build/livox_sdk2 -- -j16 -l16
+[0.389s] [  3%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/params_check.cpp.o
+[0.389s] [  3%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/parse_cfg_file.cpp.o
+[0.389s] [  3%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/__/3rdparty/FastCRC/FastCRCsw.cpp.o
+[0.389s] [  4%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/params_check.cpp.o
+[0.389s] [  5%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/livox_lidar_sdk.cpp.o
+[0.389s] [  6%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/device_manager.cpp.o
+[0.389s] [  7%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/base/network/unix/network_util.cpp.o
+[0.390s] [  8%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/base/multiple_io/multiple_io_base.cpp.o
+[0.390s] [ 12%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/device_manager.cpp.o
+[0.390s] [ 12%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/base/thread_base.cpp.o
+[0.390s] [ 12%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/upgrade_manager.cpp.o
+[0.391s] [ 13%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/__/3rdparty/FastCRC/FastCRCsw.cpp.o
+[0.391s] [ 14%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/base/io_loop.cpp.o
+[0.393s] [ 15%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/livox_lidar_sdk.cpp.o
+[0.393s] [ 16%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/base/logging.cpp.o
+[0.397s] [ 17%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/base/io_thread.cpp.o
+[0.534s] [ 18%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/base/multiple_io/multiple_io_epoll.cpp.o
+[0.627s] [ 20%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/base/multiple_io/multiple_io_select.cpp.o
+[0.632s] [ 20%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/base/multiple_io/multiple_io_poll.cpp.o
+[0.828s] [ 21%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/base/multiple_io/multiple_io_kqueue.cpp.o
+[0.914s] [ 23%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/base/wake_up/unix/wake_up_pipe.cpp.o
+[0.943s] [ 24%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/parse_cfg_file.cpp.o
+[0.965s] [ 25%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/comm/comm_port.cpp.o
+[1.051s] [ 26%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/comm/sdk_protocol.cpp.o
+[1.066s] [ 27%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/comm/generate_seq.cpp.o
+[1.082s] [ 28%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/upgrade_manager.cpp.o
+[1.100s] [ 29%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/base/io_loop.cpp.o
+[1.163s] [ 30%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/base/thread_base.cpp.o
+[1.175s] [ 31%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/upgrade/firmware.cpp.o
+[1.259s] [ 32%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/base/io_thread.cpp.o
+[1.302s] [ 34%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/upgrade/livox_lidar_upgrader.cpp.o
+[1.560s] [ 35%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/logger_handler/logger_manager.cpp.o
+[1.594s] [ 36%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/base/logging.cpp.o
+[1.857s] [ 37%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/base/network/unix/network_util.cpp.o
+[1.868s] [ 38%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/base/multiple_io/multiple_io_base.cpp.o
+[2.025s] [ 39%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/logger_handler/logger_handler.cpp.o
+[2.180s] [ 40%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/logger_handler/file_manager.cpp.o
+[2.182s] [ 41%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/data_handler/data_handler.cpp.o
+[3.324s] [ 42%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/command_handler/command_impl.cpp.o
+[3.522s] [ 43%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/command_handler/general_command_handler.cpp.o
+[3.718s] [ 45%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/command_handler/hap_command_handler.cpp.o
+[3.982s] [ 46%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/command_handler/mid360_command_handler.cpp.o
+[4.226s] [ 47%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/command_handler/build_request.cpp.o
+[4.276s] [ 48%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/base/multiple_io/multiple_io_epoll.cpp.o
+[4.460s] [ 49%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/command_handler/parse_lidar_state_info.cpp.o
+[4.760s] [ 50%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/command_handler/mid360s_command_handler.cpp.o
+[4.771s] [ 51%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/base/multiple_io/multiple_io_poll.cpp.o
+[4.874s] [ 52%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/base/multiple_io/multiple_io_select.cpp.o
+[4.874s] In file included from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/stream.h:19,
+[4.874s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/memorystream.h:22,
+[4.874s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/encodedstream.h:22,
+[4.875s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/document.h:26,
+[4.875s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/parse_lidar_state_info.h:38,
+[4.875s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/parse_lidar_state_info.cpp:2:
+[4.875s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: warning: unknown option after ‘#pragma GCC diagnostic’ kind [-Wpragmas]
+[4.875s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[4.875s]       |                             ^~~~~~~
+[4.875s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[4.875s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[4.875s]       |                                  ^~~~~~~~~~~~~~~~
+[4.875s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[4.875s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[4.875s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[4.876s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[4.876s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[4.876s]       | ^~~~~~~~~~~~~~~~~~
+[4.880s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: note: did you mean ‘-Warray-bounds’?
+[4.880s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[4.880s]       |                             ^~~~~~~
+[4.880s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[4.880s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[4.880s]       |                                  ^~~~~~~~~~~~~~~~
+[4.880s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[4.881s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[4.881s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[4.881s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[4.881s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[4.881s]       | ^~~~~~~~~~~~~~~~~~
+[4.960s] [ 53%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/command_handler/avia2_command_handler.cpp.o
+[5.078s] [ 54%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/base/multiple_io/multiple_io_kqueue.cpp.o
+[5.120s] [ 56%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/base/wake_up/unix/wake_up_pipe.cpp.o
+[5.121s] [ 57%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/debug_point_cloud_handler/debug_point_cloud_manager.cpp.o
+[5.209s] [ 58%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/comm/comm_port.cpp.o
+[5.341s] In file included from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/stream.h:19,
+[5.341s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/memorystream.h:22,
+[5.341s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/encodedstream.h:22,
+[5.341s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/document.h:26,
+[5.341s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/parse_lidar_state_info.h:38,
+[5.341s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/mid360_command_handler.cpp:37:
+[5.342s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: warning: unknown option after ‘#pragma GCC diagnostic’ kind [-Wpragmas]
+[5.342s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[5.342s]       |                             ^~~~~~~
+[5.342s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[5.342s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[5.342s]       |                                  ^~~~~~~~~~~~~~~~
+[5.342s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[5.342s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[5.342s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[5.342s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[5.342s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[5.342s]       | ^~~~~~~~~~~~~~~~~~
+[5.344s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: note: did you mean ‘-Warray-bounds’?
+[5.344s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[5.344s]       |                             ^~~~~~~
+[5.344s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[5.344s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[5.344s]       |                                  ^~~~~~~~~~~~~~~~
+[5.344s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[5.345s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[5.345s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[5.345s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[5.345s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[5.345s]       | ^~~~~~~~~~~~~~~~~~
+[5.407s] [ 59%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_static.dir/debug_point_cloud_handler/debug_point_cloud_handler.cpp.o
+[5.437s] [ 60%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/comm/sdk_protocol.cpp.o
+[5.452s] In file included from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/stream.h:19,
+[5.452s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/memorystream.h:22,
+[5.452s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/encodedstream.h:22,
+[5.452s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/document.h:26,
+[5.452s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/parse_lidar_state_info.h:38,
+[5.452s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/hap_command_handler.cpp:37:
+[5.452s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: warning: unknown option after ‘#pragma GCC diagnostic’ kind [-Wpragmas]
+[5.452s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[5.452s]       |                             ^~~~~~~
+[5.452s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[5.452s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[5.453s]       |                                  ^~~~~~~~~~~~~~~~
+[5.453s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[5.453s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[5.453s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[5.453s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[5.453s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[5.453s]       | ^~~~~~~~~~~~~~~~~~
+[5.460s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: note: did you mean ‘-Warray-bounds’?
+[5.460s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[5.460s]       |                             ^~~~~~~
+[5.460s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[5.460s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[5.460s]       |                                  ^~~~~~~~~~~~~~~~
+[5.460s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[5.460s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[5.460s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[5.460s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[5.461s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[5.461s]       | ^~~~~~~~~~~~~~~~~~
+[5.463s] [ 61%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/comm/generate_seq.cpp.o
+[5.543s] [ 62%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/upgrade/firmware.cpp.o
+[5.630s] [ 63%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/upgrade/livox_lidar_upgrader.cpp.o
+[5.815s] [ 64%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/logger_handler/logger_manager.cpp.o
+[5.868s] [ 65%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/logger_handler/logger_handler.cpp.o
+[5.923s] [ 67%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/logger_handler/file_manager.cpp.o
+[5.983s] [ 68%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/data_handler/data_handler.cpp.o
+[6.320s] In file included from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/stream.h:19,
+[6.320s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/memorystream.h:22,
+[6.320s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/encodedstream.h:22,
+[6.320s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/document.h:26,
+[6.320s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/parse_lidar_state_info.h:38,
+[6.320s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/mid360s_command_handler.cpp:37:
+[6.320s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: warning: unknown option after ‘#pragma GCC diagnostic’ kind [-Wpragmas]
+[6.320s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[6.321s]       |                             ^~~~~~~
+[6.321s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[6.321s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[6.321s]       |                                  ^~~~~~~~~~~~~~~~
+[6.321s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[6.321s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[6.321s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[6.321s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[6.321s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[6.321s]       | ^~~~~~~~~~~~~~~~~~
+[6.326s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: note: did you mean ‘-Warray-bounds’?
+[6.326s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[6.326s]       |                             ^~~~~~~
+[6.326s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[6.326s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[6.326s]       |                                  ^~~~~~~~~~~~~~~~
+[6.326s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[6.327s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[6.327s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[6.327s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[6.327s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[6.327s]       | ^~~~~~~~~~~~~~~~~~
+[6.464s] [ 69%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/command_handler/command_impl.cpp.o
+[6.544s] In file included from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/stream.h:19,
+[6.544s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/memorystream.h:22,
+[6.544s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/encodedstream.h:22,
+[6.544s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/document.h:26,
+[6.544s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/parse_lidar_state_info.h:38,
+[6.544s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/avia2_command_handler.cpp:37:
+[6.544s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: warning: unknown option after ‘#pragma GCC diagnostic’ kind [-Wpragmas]
+[6.545s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[6.545s]       |                             ^~~~~~~
+[6.545s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[6.545s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[6.545s]       |                                  ^~~~~~~~~~~~~~~~
+[6.545s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[6.545s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[6.545s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[6.545s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[6.545s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[6.545s]       | ^~~~~~~~~~~~~~~~~~
+[6.553s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: note: did you mean ‘-Warray-bounds’?
+[6.553s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[6.553s]       |                             ^~~~~~~
+[6.553s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[6.553s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[6.553s]       |                                  ^~~~~~~~~~~~~~~~
+[6.554s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[6.554s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[6.554s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[6.554s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[6.554s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[6.554s]       | ^~~~~~~~~~~~~~~~~~
+[6.554s] [ 70%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/command_handler/general_command_handler.cpp.o
+[6.965s] [ 71%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/command_handler/hap_command_handler.cpp.o
+[7.374s] [ 72%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/command_handler/mid360_command_handler.cpp.o
+[7.398s] [ 73%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/command_handler/build_request.cpp.o
+[7.643s] [ 74%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/command_handler/parse_lidar_state_info.cpp.o
+[8.067s] In file included from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/stream.h:19,
+[8.067s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/memorystream.h:22,
+[8.067s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/encodedstream.h:22,
+[8.067s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/document.h:26,
+[8.067s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/parse_lidar_state_info.h:38,
+[8.067s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/hap_command_handler.cpp:37:
+[8.067s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: warning: unknown option after ‘#pragma GCC diagnostic’ kind [-Wpragmas]
+[8.067s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[8.068s]       |                             ^~~~~~~
+[8.068s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[8.068s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[8.068s]       |                                  ^~~~~~~~~~~~~~~~
+[8.068s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[8.068s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[8.068s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[8.068s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[8.068s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[8.068s]       | ^~~~~~~~~~~~~~~~~~
+[8.072s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: note: did you mean ‘-Warray-bounds’?
+[8.072s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[8.072s]       |                             ^~~~~~~
+[8.072s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[8.072s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[8.072s]       |                                  ^~~~~~~~~~~~~~~~
+[8.072s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[8.072s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[8.072s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[8.073s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[8.073s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[8.073s]       | ^~~~~~~~~~~~~~~~~~
+[8.305s] [ 75%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/command_handler/mid360s_command_handler.cpp.o
+[8.415s] [ 76%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/command_handler/avia2_command_handler.cpp.o
+[8.436s] In file included from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/stream.h:19,
+[8.436s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/memorystream.h:22,
+[8.436s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/encodedstream.h:22,
+[8.436s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/document.h:26,
+[8.436s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/parse_lidar_state_info.h:38,
+[8.436s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/parse_lidar_state_info.cpp:2:
+[8.436s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: warning: unknown option after ‘#pragma GCC diagnostic’ kind [-Wpragmas]
+[8.436s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[8.436s]       |                             ^~~~~~~
+[8.436s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[8.437s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[8.437s]       |                                  ^~~~~~~~~~~~~~~~
+[8.437s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[8.437s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[8.437s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[8.437s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[8.437s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[8.437s]       | ^~~~~~~~~~~~~~~~~~
+[8.447s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: note: did you mean ‘-Warray-bounds’?
+[8.447s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[8.447s]       |                             ^~~~~~~
+[8.447s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[8.447s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[8.447s]       |                                  ^~~~~~~~~~~~~~~~
+[8.447s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[8.448s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[8.448s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[8.448s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[8.448s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[8.448s]       | ^~~~~~~~~~~~~~~~~~
+[8.749s] In file included from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/stream.h:19,
+[8.749s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/memorystream.h:22,
+[8.749s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/encodedstream.h:22,
+[8.749s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/document.h:26,
+[8.749s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/parse_lidar_state_info.h:38,
+[8.749s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/mid360_command_handler.cpp:37:
+[8.749s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: warning: unknown option after ‘#pragma GCC diagnostic’ kind [-Wpragmas]
+[8.749s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[8.750s]       |                             ^~~~~~~
+[8.750s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[8.750s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[8.750s]       |                                  ^~~~~~~~~~~~~~~~
+[8.750s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[8.750s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[8.750s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[8.750s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[8.750s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[8.750s]       | ^~~~~~~~~~~~~~~~~~
+[8.761s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: note: did you mean ‘-Warray-bounds’?
+[8.761s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[8.761s]       |                             ^~~~~~~
+[8.761s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[8.762s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[8.762s]       |                                  ^~~~~~~~~~~~~~~~
+[8.762s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[8.762s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[8.762s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[8.762s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[8.762s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[8.762s]       | ^~~~~~~~~~~~~~~~~~
+[8.930s] [ 78%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/debug_point_cloud_handler/debug_point_cloud_manager.cpp.o
+[9.104s] [ 79%] Building CXX object sdk_core/CMakeFiles/livox_lidar_sdk_shared.dir/debug_point_cloud_handler/debug_point_cloud_handler.cpp.o
+[9.811s] [ 80%] Linking CXX static library liblivox_lidar_sdk_static.a
+[9.969s] In file included from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/stream.h:19,
+[9.969s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/memorystream.h:22,
+[9.969s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/encodedstream.h:22,
+[9.969s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/document.h:26,
+[9.970s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/parse_lidar_state_info.h:38,
+[9.970s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/mid360s_command_handler.cpp:37:
+[9.970s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: warning: unknown option after ‘#pragma GCC diagnostic’ kind [-Wpragmas]
+[9.970s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[9.970s]       |                             ^~~~~~~
+[9.970s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[9.970s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[9.970s]       |                                  ^~~~~~~~~~~~~~~~
+[9.970s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[9.970s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[9.970s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[9.971s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[9.971s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[9.971s]       | ^~~~~~~~~~~~~~~~~~
+[9.977s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: note: did you mean ‘-Warray-bounds’?
+[9.977s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[9.977s]       |                             ^~~~~~~
+[9.977s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[9.977s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[9.978s]       |                                  ^~~~~~~~~~~~~~~~
+[9.978s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[9.978s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[9.978s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[9.978s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[9.978s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[9.978s]       | ^~~~~~~~~~~~~~~~~~
+[9.978s] In file included from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/stream.h:19,
+[9.979s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/memorystream.h:22,
+[9.979s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/encodedstream.h:22,
+[9.979s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/document.h:26,
+[9.979s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/parse_lidar_state_info.h:38,
+[9.979s]                  from /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/command_handler/avia2_command_handler.cpp:37:
+[9.979s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: warning: unknown option after ‘#pragma GCC diagnostic’ kind [-Wpragmas]
+[9.979s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[9.979s]       |                             ^~~~~~~
+[9.979s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[9.979s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[9.979s]       |                                  ^~~~~~~~~~~~~~~~
+[9.979s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[9.980s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[9.980s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[9.980s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[9.980s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[9.980s]       | ^~~~~~~~~~~~~~~~~~
+[9.986s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:542:29: note: did you mean ‘-Warray-bounds’?
+[9.986s]   542 | #define RAPIDJSON_PRAGMA(x) _Pragma(RAPIDJSON_STRINGIFY(x))
+[9.986s]       |                             ^~~~~~~
+[9.986s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:543:34: note: in expansion of macro ‘RAPIDJSON_PRAGMA’
+[9.986s]   543 | #define RAPIDJSON_DIAG_PRAGMA(x) RAPIDJSON_PRAGMA(GCC diagnostic x)
+[9.986s]       |                                  ^~~~~~~~~~~~~~~~
+[9.986s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/rapidjson.h:545:3: note: in expansion of macro ‘RAPIDJSON_DIAG_PRAGMA’
+[9.986s]   545 |   RAPIDJSON_DIAG_PRAGMA(ignored RAPIDJSON_STRINGIFY(RAPIDJSON_JOIN(-W, x)))
+[9.986s]       |   ^~~~~~~~~~~~~~~~~~~~~
+[9.987s] /home/shenyi/flio_mapping/livox_ros/src/Livox-SDK2/sdk_core/../3rdparty/rapidjson/internal/dtoa.h:36:1: note: in expansion of macro ‘RAPIDJSON_DIAG_OFF’
+[9.987s]    36 | RAPIDJSON_DIAG_OFF(array - bounds)  // some gcc versions generate wrong warnings
+[9.987s]       | ^~~~~~~~~~~~~~~~~~
+[10.349s] [ 80%] Built target livox_lidar_sdk_static
+[10.384s] [ 81%] Building CXX object samples/multi_lidars_upgrade/CMakeFiles/multi_lidars_upgrade.dir/main.cpp.o
+[10.391s] [ 82%] Building CXX object samples/lidar_cmd_observer/CMakeFiles/lidar_cmd_observer.dir/main.cpp.o
+[10.391s] [ 83%] Building CXX object samples/livox_lidar_quick_start/CMakeFiles/livox_lidar_quick_start.dir/main.cpp.o
+[10.401s] [ 84%] Building CXX object samples/logger/CMakeFiles/logger.dir/main.cpp.o
+[10.401s] [ 85%] Building CXX object samples/debug_point_cloud/CMakeFiles/debug_point_cloud.dir/main.cpp.o
+[10.810s] [ 86%] Building CXX object samples/livox_lidar_rmc_time_sync/CMakeFiles/livox_lidar_rmc_time_sync.dir/main.cpp.o
+[10.919s] [ 87%] Linking CXX executable lidar_cmd_observer
+[10.964s] [ 89%] Linking CXX executable logger
+[11.085s] [ 90%] Building CXX object samples/livox_lidar_rmc_time_sync/CMakeFiles/livox_lidar_rmc_time_sync.dir/linux/synchro.cpp.o
+[11.311s] [ 91%] Linking CXX executable livox_lidar_quick_start
+[11.528s] [ 92%] Building CXX object samples/livox_lidar_ip_set/CMakeFiles/livox_lidar_ip_set.dir/main.cpp.o
+[11.599s] [ 93%] Linking CXX executable debug_point_cloud
+[11.624s] [ 94%] Linking CXX executable multi_lidars_upgrade
+[11.778s] [ 95%] Building CXX object samples/livox_lidar_info_get/CMakeFiles/livox_lidar_info_get.dir/main.cpp.o
+[11.959s] [ 96%] Linking CXX executable livox_lidar_rmc_time_sync
+[12.431s] [ 97%] Linking CXX executable livox_lidar_ip_set
+[12.494s] [ 98%] Linking CXX executable livox_lidar_info_get
+[12.814s] [ 98%] Built target lidar_cmd_observer
+[12.915s] [ 98%] Built target logger
+[12.952s] [ 98%] Built target livox_lidar_quick_start
+[13.006s] [ 98%] Built target multi_lidars_upgrade
+[13.183s] [ 98%] Built target debug_point_cloud
+[13.468s] [ 98%] Built target livox_lidar_rmc_time_sync
+[13.621s] [ 98%] Built target livox_lidar_ip_set
+[13.728s] [ 98%] Built target livox_lidar_info_get
+[14.250s] [100%] Linking CXX shared library liblivox_lidar_sdk_shared.so
+[14.920s] [100%] Built target livox_lidar_sdk_shared
+[14.958s] Invoked command in '/home/shenyi/flio_mapping/build/livox_sdk2' returned '0': /usr/bin/cmake --build /home/shenyi/flio_mapping/build/livox_sdk2 -- -j16 -l16
+[14.959s] Invoking command in '/home/shenyi/flio_mapping/build/livox_sdk2': /usr/bin/cmake --install /home/shenyi/flio_mapping/build/livox_sdk2
+[14.968s] -- Install configuration: ""
+[14.968s] -- Installing: /home/shenyi/flio_mapping/install/livox_sdk2/lib/liblivox_lidar_sdk_static.a
+[14.998s] -- Installing: /home/shenyi/flio_mapping/install/livox_sdk2/include/livox_lidar_def.h
+[14.998s] -- Installing: /home/shenyi/flio_mapping/install/livox_sdk2/include/livox_lidar_api.h
+[14.999s] -- Installing: /home/shenyi/flio_mapping/install/livox_sdk2/include/livox_lidar_cfg.h
+[14.999s] -- Installing: /home/shenyi/flio_mapping/install/livox_sdk2/lib/liblivox_lidar_sdk_shared.so
+[15.007s] Invoked command in '/home/shenyi/flio_mapping/build/livox_sdk2' returned '0': /usr/bin/cmake --install /home/shenyi/flio_mapping/build/livox_sdk2

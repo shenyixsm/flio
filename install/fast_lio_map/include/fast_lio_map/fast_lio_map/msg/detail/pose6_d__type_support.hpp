@@ -1,0 +1,1 @@
+/home/shenyi/flio_mapping/build/fast_lio_map/rosidl_generator_cpp/fast_lio_map/msg/detail/pose6_d__type_support.hpp

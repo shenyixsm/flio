@@ -1,0 +1,5 @@
+/home/shenyi/flio_mapping/install/livox_sdk2/lib/liblivox_lidar_sdk_static.a
+/home/shenyi/flio_mapping/install/livox_sdk2/include/livox_lidar_def.h
+/home/shenyi/flio_mapping/install/livox_sdk2/include/livox_lidar_api.h
+/home/shenyi/flio_mapping/install/livox_sdk2/include/livox_lidar_cfg.h
+/home/shenyi/flio_mapping/install/livox_sdk2/lib/liblivox_lidar_sdk_shared.so

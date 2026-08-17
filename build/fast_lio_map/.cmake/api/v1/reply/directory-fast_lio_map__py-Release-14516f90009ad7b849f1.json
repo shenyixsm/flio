@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "fast_lio_map__py",
+		"source" : "/home/shenyi/flio_mapping/build/fast_lio_map/fast_lio_map__py"
+	}
+}

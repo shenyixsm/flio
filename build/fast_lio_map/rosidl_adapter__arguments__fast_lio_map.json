@@ -1,0 +1,6 @@
+{
+  "package_name": "fast_lio_map",
+  "non_idl_tuples": [
+    "/home/shenyi/flio_mapping/src/flio_mapping:msg/Pose6D.msg"
+  ]
+}

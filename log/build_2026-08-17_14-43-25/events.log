@@ -1,0 +1,257 @@
+[0.000000] (-) TimerEvent: {}
+[0.000178] (-) JobUnselected: {'identifier': 'fast_lio_map'}
+[0.000194] (-) JobUnselected: {'identifier': 'map_cleaner'}
+[0.000205] (pcd2pgm) JobQueued: {'identifier': 'pcd2pgm', 'dependencies': OrderedDict()}
+[0.000443] (pcd2pgm) JobStarted: {'identifier': 'pcd2pgm'}
+[0.007188] (pcd2pgm) JobProgress: {'identifier': 'pcd2pgm', 'progress': 'cmake'}
+[0.007742] (pcd2pgm) Command: {'cmd': ['/usr/bin/cmake', '/home/shenyi/flio_mapping/src/pcd2pgm', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/shenyi/flio_mapping/install/pcd2pgm'], 'cwd': '/home/shenyi/flio_mapping/build/pcd2pgm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'shenyi'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/shenyi'), ('OLDPWD', '/home/shenyi/flio_mapping/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2385'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'shenyi'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'shenyi'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/shenyi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/shenyi-ThinkBook-14-G8-IRL:@/tmp/.ICE-unix/2149,unix/shenyi-ThinkBook-14-G8-IRL:/tmp/.ICE-unix/2149'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/943218d9_01e9_465e_b863_305f14d8947f'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BMV7T3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.230'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/shenyi/flio_mapping/build/pcd2pgm'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099859] (-) TimerEvent: {}
+[0.112581] (pcd2pgm) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199988] (-) TimerEvent: {}
+[0.201650] (pcd2pgm) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.208449] (pcd2pgm) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.290323] (pcd2pgm) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.298250] (pcd2pgm) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.299359] (pcd2pgm) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.299788] (pcd2pgm) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.300039] (-) TimerEvent: {}
+[0.302305] (pcd2pgm) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.390593] (pcd2pgm) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.395495] (pcd2pgm) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.395576] (pcd2pgm) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.395956] (pcd2pgm) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.398018] (pcd2pgm) StdoutLine: {'line': b'-- Found ament_cmake_auto: 1.3.14 (/opt/ros/humble/share/ament_cmake_auto/cmake)\n'}
+[0.400143] (-) TimerEvent: {}
+[0.500340] (-) TimerEvent: {}
+[0.516916] (pcd2pgm) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.565782] (pcd2pgm) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.600474] (-) TimerEvent: {}
+[0.674854] (pcd2pgm) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.677789] (pcd2pgm) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.683432] (pcd2pgm) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.691848] (pcd2pgm) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.700559] (-) TimerEvent: {}
+[0.702474] (pcd2pgm) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.732734] (pcd2pgm) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.734512] (pcd2pgm) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.800693] (-) TimerEvent: {}
+[0.810542] (pcd2pgm) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.834462] (pcd2pgm) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.866193] (pcd2pgm) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.875514] (pcd2pgm) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.900852] (-) TimerEvent: {}
+[0.956675] (pcd2pgm) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.956899] (pcd2pgm) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.000998] (-) TimerEvent: {}
+[1.036428] (pcd2pgm) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.037984] (pcd2pgm) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.101156] (-) TimerEvent: {}
+[1.171285] (pcd2pgm) StdoutLine: {'line': b"-- Checking for module 'eigen3'\n"}
+[1.184150] (pcd2pgm) StdoutLine: {'line': b'--   Found eigen3, version 3.4.0\n'}
+[1.201309] (-) TimerEvent: {}
+[1.218567] (pcd2pgm) StdoutLine: {'line': b'-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") \n'}
+[1.218786] (pcd2pgm) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[1.248581] (pcd2pgm) StdoutLine: {'line': b"-- Checking for module 'flann'\n"}
+[1.260406] (pcd2pgm) StdoutLine: {'line': b'--   Found flann, version 1.9.1\n'}
+[1.301387] (pcd2pgm) StdoutLine: {'line': b'-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  \n'}
+[1.301590] (-) TimerEvent: {}
+[1.301717] (pcd2pgm) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)\n'}
+[1.401746] (-) TimerEvent: {}
+[1.502082] (-) TimerEvent: {}
+[1.602419] (-) TimerEvent: {}
+[1.702795] (-) TimerEvent: {}
+[1.803155] (-) TimerEvent: {}
+[1.903498] (-) TimerEvent: {}
+[2.003878] (-) TimerEvent: {}
+[2.104282] (-) TimerEvent: {}
+[2.204637] (-) TimerEvent: {}
+[2.277866] (pcd2pgm) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[2.292553] (pcd2pgm) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.25\n'}
+[2.304730] (-) TimerEvent: {}
+[2.329086] (pcd2pgm) StdoutLine: {'line': b'-- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  \n'}
+[2.331340] (pcd2pgm) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.398003] (pcd2pgm) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[2.404824] (-) TimerEvent: {}
+[2.505080] (-) TimerEvent: {}
+[2.511306] (pcd2pgm) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[2.518382] (pcd2pgm) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.524798] (pcd2pgm) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[2.605229] (-) TimerEvent: {}
+[2.654260] (pcd2pgm) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[2.705475] (-) TimerEvent: {}
+[2.779896] (pcd2pgm) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.805593] (-) TimerEvent: {}
+[2.879323] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  \n'}
+[2.879979] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  \n'}
+[2.880564] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  \n'}
+[2.897330] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  \n'}
+[2.898822] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  \n'}
+[2.899664] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  \n'}
+[2.900022] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_2D: /usr/include/pcl-1.12  \n'}
+[2.900286] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_GEOMETRY: /usr/include/pcl-1.12  \n'}
+[2.901034] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  \n'}
+[2.901857] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  \n'}
+[2.902598] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  \n'}
+[2.903031] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  \n'}
+[2.903731] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  \n'}
+[2.904417] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  \n'}
+[2.904924] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  \n'}
+[2.905583] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  \n'}
+[2.905668] (-) TimerEvent: {}
+[2.906222] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  \n'}
+[2.906835] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  \n'}
+[2.907504] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  \n'}
+[2.908053] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  \n'}
+[2.908656] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  \n'}
+[2.908800] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_MODELER: /usr/include/pcl-1.12  \n'}
+[2.909316] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  \n'}
+[2.909930] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  \n'}
+[2.910597] (pcd2pgm) StdoutLine: {'line': b'-- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  \n'}
+[2.927204] (pcd2pgm) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[2.928408] (pcd2pgm) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[2.928588] (pcd2pgm) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[2.984216] (pcd2pgm) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.994335] (pcd2pgm) StdoutLine: {'line': b"-- Added test 'clang_format' to check C / C++ code style\n"}
+[2.994939] (pcd2pgm) StdoutLine: {'line': b"-- Added test 'clang_tidy' to check C / C++ code style\n"}
+[2.995344] (pcd2pgm) StdoutLine: {'line': b"-- Added test 'black' to check Python code style\n"}
+[2.995520] (pcd2pgm) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.995713] (pcd2pgm) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[2.997801] (pcd2pgm) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.005881] (-) TimerEvent: {}
+[3.056452] (pcd2pgm) StdoutLine: {'line': b'-- Generating done\n'}
+[3.064054] (pcd2pgm) StdoutLine: {'line': b'-- Build files have been written to: /home/shenyi/flio_mapping/build/pcd2pgm\n'}
+[3.075029] (pcd2pgm) CommandEnded: {'returncode': 0}
+[3.076895] (pcd2pgm) JobProgress: {'identifier': 'pcd2pgm', 'progress': 'build'}
+[3.076936] (pcd2pgm) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shenyi/flio_mapping/build/pcd2pgm', '--', '-j16', '-l16'], 'cwd': '/home/shenyi/flio_mapping/build/pcd2pgm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'shenyi'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/shenyi'), ('OLDPWD', '/home/shenyi/flio_mapping/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2385'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'shenyi'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'shenyi'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/shenyi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/shenyi-ThinkBook-14-G8-IRL:@/tmp/.ICE-unix/2149,unix/shenyi-ThinkBook-14-G8-IRL:/tmp/.ICE-unix/2149'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/943218d9_01e9_465e_b863_305f14d8947f'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BMV7T3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.230'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/shenyi/flio_mapping/build/pcd2pgm'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.105969] (-) TimerEvent: {}
+[3.131001] (pcd2pgm) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/pcd2pgm_node.dir/rclcpp_components/node_main_pcd2pgm_node.cpp.o\x1b[0m\n'}
+[3.133854] (pcd2pgm) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/pcd2pgm.dir/src/pcd2pgm.cpp.o\x1b[0m\n'}
+[3.206105] (-) TimerEvent: {}
+[3.306345] (-) TimerEvent: {}
+[3.406697] (-) TimerEvent: {}
+[3.506992] (-) TimerEvent: {}
+[3.607321] (-) TimerEvent: {}
+[3.707619] (-) TimerEvent: {}
+[3.807923] (-) TimerEvent: {}
+[3.908248] (-) TimerEvent: {}
+[4.008631] (-) TimerEvent: {}
+[4.108947] (-) TimerEvent: {}
+[4.209247] (-) TimerEvent: {}
+[4.309677] (-) TimerEvent: {}
+[4.410038] (-) TimerEvent: {}
+[4.510305] (-) TimerEvent: {}
+[4.610552] (-) TimerEvent: {}
+[4.710791] (-) TimerEvent: {}
+[4.811019] (-) TimerEvent: {}
+[4.911287] (-) TimerEvent: {}
+[5.011560] (-) TimerEvent: {}
+[5.111856] (-) TimerEvent: {}
+[5.212092] (-) TimerEvent: {}
+[5.240935] (pcd2pgm) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable pcd2pgm_node\x1b[0m\n'}
+[5.312221] (-) TimerEvent: {}
+[5.347844] (pcd2pgm) StdoutLine: {'line': b'[ 75%] Built target pcd2pgm_node\n'}
+[5.412347] (-) TimerEvent: {}
+[5.512625] (-) TimerEvent: {}
+[5.612900] (-) TimerEvent: {}
+[5.713172] (-) TimerEvent: {}
+[5.813402] (-) TimerEvent: {}
+[5.913676] (-) TimerEvent: {}
+[6.013921] (-) TimerEvent: {}
+[6.114204] (-) TimerEvent: {}
+[6.214449] (-) TimerEvent: {}
+[6.314687] (-) TimerEvent: {}
+[6.414987] (-) TimerEvent: {}
+[6.515324] (-) TimerEvent: {}
+[6.615604] (-) TimerEvent: {}
+[6.715809] (-) TimerEvent: {}
+[6.816095] (-) TimerEvent: {}
+[6.916371] (-) TimerEvent: {}
+[7.016621] (-) TimerEvent: {}
+[7.116943] (-) TimerEvent: {}
+[7.217193] (-) TimerEvent: {}
+[7.317424] (-) TimerEvent: {}
+[7.417681] (-) TimerEvent: {}
+[7.517941] (-) TimerEvent: {}
+[7.618184] (-) TimerEvent: {}
+[7.718473] (-) TimerEvent: {}
+[7.818713] (-) TimerEvent: {}
+[7.918970] (-) TimerEvent: {}
+[8.019230] (-) TimerEvent: {}
+[8.119531] (-) TimerEvent: {}
+[8.219917] (-) TimerEvent: {}
+[8.320173] (-) TimerEvent: {}
+[8.420549] (-) TimerEvent: {}
+[8.521023] (-) TimerEvent: {}
+[8.621299] (-) TimerEvent: {}
+[8.721593] (-) TimerEvent: {}
+[8.821916] (-) TimerEvent: {}
+[8.922186] (-) TimerEvent: {}
+[9.022443] (-) TimerEvent: {}
+[9.122792] (-) TimerEvent: {}
+[9.223206] (-) TimerEvent: {}
+[9.323742] (-) TimerEvent: {}
+[9.423989] (-) TimerEvent: {}
+[9.524214] (-) TimerEvent: {}
+[9.624456] (-) TimerEvent: {}
+[9.724722] (-) TimerEvent: {}
+[9.824963] (-) TimerEvent: {}
+[9.925197] (-) TimerEvent: {}
+[10.025460] (-) TimerEvent: {}
+[10.125688] (-) TimerEvent: {}
+[10.226049] (-) TimerEvent: {}
+[10.326344] (-) TimerEvent: {}
+[10.426676] (-) TimerEvent: {}
+[10.526984] (-) TimerEvent: {}
+[10.627305] (-) TimerEvent: {}
+[10.727676] (-) TimerEvent: {}
+[10.827976] (-) TimerEvent: {}
+[10.928282] (-) TimerEvent: {}
+[11.028667] (-) TimerEvent: {}
+[11.076038] (pcd2pgm) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libpcd2pgm.so\x1b[0m\n'}
+[11.128799] (-) TimerEvent: {}
+[11.229112] (-) TimerEvent: {}
+[11.329497] (-) TimerEvent: {}
+[11.429840] (-) TimerEvent: {}
+[11.530187] (-) TimerEvent: {}
+[11.630552] (-) TimerEvent: {}
+[11.730857] (-) TimerEvent: {}
+[11.808018] (pcd2pgm) StdoutLine: {'line': b'[100%] Built target pcd2pgm\n'}
+[11.831018] (-) TimerEvent: {}
+[11.848998] (pcd2pgm) CommandEnded: {'returncode': 0}
+[11.849905] (pcd2pgm) JobProgress: {'identifier': 'pcd2pgm', 'progress': 'install'}
+[11.861094] (pcd2pgm) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/shenyi/flio_mapping/build/pcd2pgm'], 'cwd': '/home/shenyi/flio_mapping/build/pcd2pgm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'shenyi'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/shenyi'), ('OLDPWD', '/home/shenyi/flio_mapping/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2385'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'shenyi'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'shenyi'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/shenyi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/shenyi-ThinkBook-14-G8-IRL:@/tmp/.ICE-unix/2149,unix/shenyi-ThinkBook-14-G8-IRL:/tmp/.ICE-unix/2149'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/943218d9_01e9_465e_b863_305f14d8947f'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BMV7T3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.230'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/shenyi/flio_mapping/build/pcd2pgm'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[11.872834] (pcd2pgm) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[11.873625] (pcd2pgm) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[11.874031] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/lib/pcd2pgm/pcd2pgm_node\n'}
+[11.888096] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/include/pcd2pgm/pcd2pgm/pcd2pgm.hpp\n'}
+[11.901922] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/environment/library_path.sh\n'}
+[11.912291] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/environment/library_path.dsv\n'}
+[11.918103] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/lib/libpcd2pgm.so\n'}
+[11.925498] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/config/pcd2pgm.yaml\n'}
+[11.931093] (-) TimerEvent: {}
+[11.933061] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/launch/pcd2pgm_launch.py\n'}
+[11.941239] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/rviz/pcd2pgm.rviz\n'}
+[11.948946] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/ament_index/resource_index/package_run_dependencies/pcd2pgm\n'}
+[11.957013] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/ament_index/resource_index/parent_prefix_path/pcd2pgm\n'}
+[11.967044] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/environment/ament_prefix_path.sh\n'}
+[11.975671] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/environment/ament_prefix_path.dsv\n'}
+[11.982349] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/environment/path.sh\n'}
+[11.990789] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/environment/path.dsv\n'}
+[11.997616] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/local_setup.bash\n'}
+[12.003411] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/local_setup.sh\n'}
+[12.009377] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/local_setup.zsh\n'}
+[12.015105] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/local_setup.dsv\n'}
+[12.023412] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/package.dsv\n'}
+[12.031228] (-) TimerEvent: {}
+[12.032282] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/ament_index/resource_index/packages/pcd2pgm\n'}
+[12.042900] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/ament_index/resource_index/rclcpp_components/pcd2pgm\n'}
+[12.052884] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[12.061986] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[12.075232] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[12.087949] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/cmake/pcd2pgmConfig.cmake\n'}
+[12.098696] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/cmake/pcd2pgmConfig-version.cmake\n'}
+[12.109165] (pcd2pgm) StdoutLine: {'line': b'-- Symlinking: /home/shenyi/flio_mapping/install/pcd2pgm/share/pcd2pgm/package.xml\n'}
+[12.117189] (pcd2pgm) CommandEnded: {'returncode': 0}
+[12.131563] (-) TimerEvent: {}
+[12.142270] (pcd2pgm) JobEnded: {'identifier': 'pcd2pgm', 'rc': 0}
+[12.142673] (-) EventReactorShutdown: {}

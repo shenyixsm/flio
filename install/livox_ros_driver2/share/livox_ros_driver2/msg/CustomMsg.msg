@@ -1,0 +1,1 @@
+/home/shenyi/flio_mapping/livox_ros/src/livox_ros_driver2/msg/CustomMsg.msg

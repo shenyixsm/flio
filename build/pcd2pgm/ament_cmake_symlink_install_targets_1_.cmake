@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/shenyi/flio_mapping/build/pcd2pgm/libpcd2pgm.so" "TARGETS" "pcd2pgm" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")

@@ -1,0 +1,17 @@
+/home/shenyi/flio_mapping/install/map_cleaner/lib/map_cleaner/map_cleaner_node
+/home/shenyi/flio_mapping/install/map_cleaner/share/map_cleaner/launch/launch/clean_map.launch.py
+/home/shenyi/flio_mapping/install/map_cleaner/share/ament_index/resource_index/package_run_dependencies/map_cleaner
+/home/shenyi/flio_mapping/install/map_cleaner/share/ament_index/resource_index/parent_prefix_path/map_cleaner
+/home/shenyi/flio_mapping/install/map_cleaner/share/map_cleaner/environment/ament_prefix_path.sh
+/home/shenyi/flio_mapping/install/map_cleaner/share/map_cleaner/environment/ament_prefix_path.dsv
+/home/shenyi/flio_mapping/install/map_cleaner/share/map_cleaner/environment/path.sh
+/home/shenyi/flio_mapping/install/map_cleaner/share/map_cleaner/environment/path.dsv
+/home/shenyi/flio_mapping/install/map_cleaner/share/map_cleaner/local_setup.bash
+/home/shenyi/flio_mapping/install/map_cleaner/share/map_cleaner/local_setup.sh
+/home/shenyi/flio_mapping/install/map_cleaner/share/map_cleaner/local_setup.zsh
+/home/shenyi/flio_mapping/install/map_cleaner/share/map_cleaner/local_setup.dsv
+/home/shenyi/flio_mapping/install/map_cleaner/share/map_cleaner/package.dsv
+/home/shenyi/flio_mapping/install/map_cleaner/share/ament_index/resource_index/packages/map_cleaner
+/home/shenyi/flio_mapping/install/map_cleaner/share/map_cleaner/cmake/map_cleanerConfig.cmake
+/home/shenyi/flio_mapping/install/map_cleaner/share/map_cleaner/cmake/map_cleanerConfig-version.cmake
+/home/shenyi/flio_mapping/install/map_cleaner/share/map_cleaner/package.xml
